@@ -1,0 +1,729 @@
+<!-- Made by tools/github/make_page.mjs from the words of the in-game menu. Change the words there, not here. -->
+<div align="center">
+
+<img src="images/banner.png" alt="Ceezun's Heroes" width="100%">
+
+# Ceezun's Heroes
+
+**13 heroes, one mod, one jar.** Find their powers in your world, collect the Infinity Stones and stop another Earth from falling on yours.
+
+[![Latest version](https://img.shields.io/github/v/release/CallumPainX1/ceezuns-heroes?style=for-the-badge&label=version&color=e62429)](https://github.com/CallumPainX1/ceezuns-heroes/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/CallumPainX1/ceezuns-heroes/total?style=for-the-badge&color=f0a030)](https://github.com/CallumPainX1/ceezuns-heroes/releases)
+![Minecraft 26.3](https://img.shields.io/badge/minecraft-26.3-3c8527?style=for-the-badge)
+![Fabric](https://img.shields.io/badge/loader-fabric-dbb68a?style=for-the-badge)
+
+### [⬇ Download the latest version](https://github.com/CallumPainX1/ceezuns-heroes/releases/latest/download/ceezuns_heroes.jar)
+
+[Install](#install) · [Heroes](#the-heroes) · [Infinity Saga](#the-infinity-saga) · [Incursions](#incursions) · [Items](#items) · [Commands](#commands) · [Questions](#questions)
+
+</div>
+
+<table>
+<tr><td width="50%"><img src="images/shots/incursion.jpg" alt="Another Earth over yours: an incursion"><br><sub>Another Earth over yours: an incursion</sub></td><td width="50%"><img src="images/shots/war-machine.jpg" alt="War Machine marks his targets"><br><sub>War Machine marks his targets</sub></td></tr>
+<tr><td width="50%"><img src="images/shots/panther-temple.jpg" alt="The Panther Temple"><br><sub>The Panther Temple</sub></td><td width="50%"><img src="images/shots/gamma-lab.jpg" alt="The Gamma Lab"><br><sub>The Gamma Lab</sub></td></tr>
+<tr><td width="50%"><img src="images/shots/turned-library.jpg" alt="The Turned Library"><br><sub>The Turned Library</sub></td><td width="50%"><img src="images/shots/menu.jpg" alt="Every hero is explained in the game"><br><sub>Every hero is explained in the game</sub></td></tr>
+</table>
+
+## Install
+
+<p align="center"><img src="images/section-install.png" alt="install" width="100%"></p>
+
+1. Install **Java 25** or newer if your launcher does not bring its own, and [Fabric Loader](https://fabricmc.net/use/installer/) for **Minecraft 26.3**.
+2. Put [Fabric API](https://modrinth.com/mod/fabric-api) for 26.3 in your `mods` folder.
+3. [Download Ceezun's Heroes](https://github.com/CallumPainX1/ceezuns-heroes/releases/latest/download/ceezuns_heroes.jar) and put it in the same folder.
+4. Start the game. **Ceezun's Heroes** on the pause screen opens the menu with every hero, quest and item.
+
+<details>
+<summary><b>Where is my mods folder?</b></summary>
+
+- **Windows:** press <kbd>Win</kbd> + <kbd>R</kbd>, type `%appdata%\.minecraft\mods` and press Enter
+- **Mac:** `~/Library/Application Support/minecraft/mods`
+- **Linux:** `~/.minecraft/mods`
+- **CurseForge, Modrinth and other launchers:** open the profile, then its folder, then `mods`
+
+</details>
+
+### It keeps itself up to date
+
+When the game starts, the mod looks here for a newer version, downloads it in the background and puts it in place once you close the game. The next time you play, you have it. It tells you when it does.
+
+To turn that off, set `"autoUpdate"` to `false` in `config/ceezuns_heroes_update.json`.
+
+### Playing with friends
+
+The server and everybody on it need the mod, all in the **same version**. Servers update themselves in the same way, when they are restarted.
+
+## The heroes
+
+<p align="center"><img src="images/section-heroes.png" alt="the heroes" width="100%"></p>
+
+You are one hero at a time: a new power takes the old one away. Every hero locks on to whoever is nearest to your crosshair, and the abilities are always on the same keys:
+
+| <kbd>R</kbd> | <kbd>Right click</kbd> | <kbd>V</kbd> | <kbd>Z</kbd> | <kbd>B</kbd> | <kbd>G</kbd> | <kbd>U</kbd> |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Ability 1 | Ability 2 | Ability 3 | Ability 4 | Ability 5 | Sixth ability, for those who have one | Suit on and off |
+
+Change them under Options → Controls. The ones on this page are the ones it comes with.
+
+<table>
+<tr><td width="33%" align="center"><a href="#spider-man"><img src="images/heroes/spiderman.png" alt="Spider-Man"></a><br><b>Spider-Man</b><br><sub>Bitten by a radioactive spider</sub></td><td width="33%" align="center"><a href="#iron-man"><img src="images/heroes/ironman.png" alt="Iron Man"></a><br><b>Iron Man</b><br><sub>A flight suit powered by the Reactor</sub></td><td width="33%" align="center"><a href="#war-machine"><img src="images/heroes/warmachine.png" alt="War Machine"></a><br><b>War Machine</b><br><sub>Tony Stark's tech, painted for war</sub></td></tr>
+<tr><td width="33%" align="center"><a href="#dr-doom"><img src="images/heroes/drdoommod.png" alt="Dr Doom"></a><br><b>Dr Doom</b><br><sub>Sorcerer-king in an iron mask</sub></td><td width="33%" align="center"><a href="#thor"><img src="images/heroes/thors_weapons.png" alt="Thor"></a><br><b>Thor</b><br><sub>Worthy of Stormbreaker</sub></td><td width="33%" align="center"><a href="#wolverine"><img src="images/heroes/wolverine.png" alt="Wolverine"></a><br><b>Wolverine</b><br><sub>He always heals</sub></td></tr>
+<tr><td width="33%" align="center"><a href="#deadpool"><img src="images/heroes/deadpool.png" alt="Deadpool"></a><br><b>Deadpool</b><br><sub>He knows he is in a game</sub></td><td width="33%" align="center"><a href="#hulk"><img src="images/heroes/hulk.png" alt="Hulk"></a><br><b>Hulk</b><br><sub>The angrier he gets, the harder he hits</sub></td><td width="33%" align="center"><a href="#captain-america"><img src="images/heroes/captainamerica.png" alt="Captain America"></a><br><b>Captain America</b><br><sub>The shield always comes back</sub></td></tr>
+<tr><td width="33%" align="center"><a href="#doctor-strange"><img src="images/heroes/strange.png" alt="Doctor Strange"></a><br><b>Doctor Strange</b><br><sub>Master of the mystic arts</sub></td><td width="33%" align="center"><a href="#black-panther"><img src="images/heroes/panther.png" alt="Black Panther"></a><br><b>Black Panther</b><br><sub>The suit remembers every hit</sub></td><td width="33%" align="center"><a href="#ant-man"><img src="images/heroes/antman.png" alt="Ant-Man"></a><br><b>Ant-Man</b><br><sub>Any size he likes</sub></td></tr>
+<tr><td width="33%" align="center"><a href="#god-emperor-doom"><img src="images/heroes/godemperordoom.png" alt="God Emperor Doom"></a><br><b>God Emperor Doom</b><br><sub>He sits above every world</sub></td></tr>
+</table>
+
+### Spider-Man
+
+<img src="images/heroes/spiderman.png" alt="Spider-Man" width="100%">
+
+> Fast, hard to catch and hardly ever on the ground. He swings, sticks to walls and ties people up in webs.
+
+**Where:** Find a laboratory in forests, plains, savannas, taigas or deserts. Upstairs, behind the iron door with the warning stripes, right click the spider in its glass case.
+
+<details>
+<summary><b>🕷️ Abilities</b></summary>
+
+| Key | Ability | What it does |
+| :---: | --- | --- |
+| <kbd>U</kbd> | **Suit** | Puts the suit on, or takes it off. |
+| <kbd>R</kbd> | **Latch Leap** | Webs a target up to 40 blocks away and flies at it feet first. Hits whoever stands next to it as well. |
+| <kbd>Right click</kbd> | **Web Swing** | Hold it with an empty hand to swing, and let go to fly on. Tap it for a web zip: a web from each hand yanks you forward, and you keep the speed. Steer with the movement keys, and jump to reel yourself in. Hang still for a few seconds and you turn upside down; you can sway gently like that, and a fast swing or letting go flips you upright. |
+| <kbd>V</kbd> | **Web Pull** | Yanks a target, or dropped items, to you. |
+| <kbd>Z</kbd> | **Web Up** | Sticks a target to the ground for 4 seconds. Whoever is flying falls out of the sky. |
+| <kbd>B</kbd> | **Spider Sense** | For 6 seconds everything near you slows right down, threats glow red and nothing hits you. |
+| Always on | **Wall Crawling** | Swing into a wall and you stick to it. Crawl with the movement keys, jump to leap off, sneak to let go. |
+
+</details>
+
+<details>
+<summary><b>🗺️ How to get the power, step by step</b></summary>
+
+1. Look for a laboratory in forests, plains, savannas, taigas or deserts.
+2. Go upstairs, through the iron door with the warning stripes.
+3. Right click the spider in its glass case.
+4. Press <kbd>U</kbd> to suit up.
+
+**Losing it:** Becoming another hero takes the powers away, and the spider is back in its case.
+
+</details>
+
+<p align="right"><a href="#ceezuns-heroes">⬆ back to the top</a></p>
+
+---
+
+### Iron Man
+
+<img src="images/heroes/ironman.png" alt="Iron Man" width="100%">
+
+> The only suit that shows you the world through its helmet. It flies, and it hits hard from far away.
+
+**Where:** Find the crashed escape pod, 1,000 to 4,000 blocks from where the world starts. Look for the smoke and the red beacon, then right click the suit.
+
+<details>
+<summary><b>🚀 Abilities</b></summary>
+
+| Key | Ability | What it does |
+| :---: | --- | --- |
+| <kbd>U</kbd> | **Suit** | Builds the suit around you, or takes it off. You need the Reactor on you. It gives you two rows of hearts, takes the edge off every hero's powers, and repairs you all the time: four times as fast once nothing has hurt you for 4 seconds. |
+| <kbd>R</kbd> | **Wrist Rocket** | A rocket off the wrist that chases whoever is in the brackets. |
+| <kbd>Right click</kbd> | **Repulsor** | Blasts from the palms with an empty hand. There is no cooldown, so keep clicking, but aim well: they only bend a little towards whoever is close to your crosshair. A single blast is light and does not slow anybody down. Keep the button down for a second longer and let go to fire both at once. |
+| <kbd>V</kbd> | **Laser** | One press fires a huge red laser for a second. It stays on whoever is in the brackets, wherever they run, and burns through everybody else in the way. Aimed at nobody, it cuts plants, leaves, glass, ice and wood. |
+| <kbd>Z</kbd> | **Catch and Slam** | Fly flat out at whoever is in the brackets, grab them and carry them where you look. Fly them into a wall or the ground, or press it again to dive. You only have them for 3 seconds: after that the suit takes you both down. |
+| <kbd>B</kbd> | **HUD Overload** | Hack whoever is in the brackets. For 10 seconds about half of their attacks go wrong, and they never know which. Does nothing to Doctor Doom, God Emperor Doom or whoever holds the Stormbreaker or an Infinity Stone: there is nothing in them to hack. |
+| <kbd>Space ×2</kbd> | **Flight** | Press jump twice to fly. Look where you want to go, sprint to boost, sneak to brake and hover. |
+| <kbd>Y</kbd> | **Scanner** | Searches for buildings and biomes, and puts waypoints on your helmet display. Its Music button opens the suit's own speakers: paste a YouTube link and everyone within 48 blocks hears it, no AirPods needed. |
+
+</details>
+
+<details>
+<summary><b>🗺️ How to get the power, step by step</b></summary>
+
+1. Look for a crashed escape pod, 1,000 to 4,000 blocks from where the world starts. It has smoke and a red beacon.
+2. Right click the suit inside to take the Reactor.
+3. Press <kbd>U</kbd> to suit up. Keep the Reactor on you: whoever carries it owns the suit.
+
+**Losing it:** Whoever carries the Reactor owns the suit. Drop it, die or become another hero, and anybody can pick it up.
+
+</details>
+
+<p align="right"><a href="#ceezuns-heroes">⬆ back to the top</a></p>
+
+---
+
+### War Machine
+
+<img src="images/heroes/warmachine.png" alt="War Machine" width="100%">
+
+> The heavy one. He flies like Iron Man, all in red, but carries far more: a gun on his shoulder, missiles, a sonic cannon and an airstrike. His helmet finds ores, blocks and people.
+
+**Where:** Find the Playboy Mansion, 1,000 to 4,000 blocks from where the world starts. Two beams of light swing over it, red and white, so look for them at a distance. The suit stands behind glass in the showroom beside the drive: right click it.
+
+<details>
+<summary><b>💥 Abilities</b></summary>
+
+| Key | Ability | What it does |
+| :---: | --- | --- |
+| <kbd>U</kbd> | **Suit** | Builds the suit around you, or takes it off. You need the Reactor on you. It gives you two rows of hearts, takes the edge off every hero's powers, and repairs you all the time: four times as fast once nothing has hurt you for 4 seconds. |
+| <kbd>R</kbd> | **Missile Barrage** | Pods rise behind your shoulders and mark up to six people near your crosshair. Twelve missiles pour out, shared between them, and chase them down. |
+| <kbd>Right click</kbd> | **Shoulder Minigun** | Hold right click with anything in your hand and the gun on your shoulder swings out and sprays whoever is in the brackets, following them on its own. You can run, fly and use every other weapon while it fires. Each hit is light and pushes nobody. After 6 seconds it is too hot and needs 4 to cool: the bar under your sight shows how hot it is. |
+| <kbd>V</kbd> | **Bunker Buster** | One huge rocket from the tube on your left shoulder. It drills into whatever it hits, or into whoever it hits and goes with them, and a second later it explodes. Blocks are not damaged. |
+| <kbd>Z</kbd> | **Sonic Cannon** | Both gauntlets open and send out a shockwave. It hurts everybody in front of you within 18 blocks, throws them back and slows them for 4 seconds. |
+| <kbd>B</kbd> | **Airstrike** | Point at a spot up to 80 blocks away, or at whoever is in the brackets. A second later nine missiles come down in a line across it. The mark follows a locked target, and a few of the missiles go after them. |
+| <kbd>G</kbd> | **Repulsor** | Blasts from the palms with an empty hand. There is no cooldown, so keep tapping, but aim well: they only bend a little towards whoever is close to your crosshair. A single blast is light and does not slow anybody down. Keep the key down for a second longer and let go to fire both at once. |
+| <kbd>Space ×2</kbd> | **Flight** | Press jump twice to fly. Look where you want to go, sprint to boost, sneak to brake and hover. |
+| <kbd>Y</kbd> | **Scanner** | Opens his own menu. Ores: switch on the ones you want and they light up through walls within 20 blocks. Players: click anybody and a live ping follows them on your display, with their distance and direction. Block ESP: search for any block and see it through walls. The Music button opens the suit's own speakers. |
+
+</details>
+
+<details>
+<summary><b>🗺️ How to get the power, step by step</b></summary>
+
+1. Look for the Playboy Mansion, 1,000 to 4,000 blocks from where the world starts. It is in open country: plains, meadows, savannas, deserts or light woods.
+2. At a distance, watch the sky: a red and a white beam swing over the roof for as long as the suit is there.
+3. Go up the drive with the lit edges and in at the open front of the black showroom on the left.
+4. Right click the suit in its glass case and stand still while it closes round you.
+5. Press <kbd>U</kbd> to take it off or put it on. Keep the red Reactor on you: whoever carries it owns the suit.
+6. No luck? If the land was explored before this update, an operator can build one with /ceezunheroes warmachine mansion place.
+
+**Losing it:** Whoever carries War Machine's Reactor owns the suit. Drop it, die or become another hero, and anybody can pick it up.
+
+</details>
+
+<p align="right"><a href="#ceezuns-heroes">⬆ back to the top</a></p>
+
+---
+
+### Dr Doom
+
+<img src="images/heroes/drdoommod.png" alt="Dr Doom" width="100%">
+
+> Magic and armour together. He appears in front of people, drains them and heals himself with it.
+
+**Where:** Find the Doom Mask in a chest of an ancient city. It is rare: about 3 in 100 of the main chests have one. Wear it to become Doom.
+
+<details>
+<summary><b>🎭 Abilities</b></summary>
+
+| Key | Ability | What it does |
+| :---: | --- | --- |
+| <kbd>H</kbd> | **Transform** | Becomes Doom, or powers him down. |
+| <kbd>R</kbd> | **Heavy Punch** | Teleports you to whoever you look at, up to 24 blocks away, and hits straight through a shield. |
+| <kbd>Right click</kbd> | **Beam** | Hold it with an empty hand to charge a beam that keeps on hurting. A quick tap does nothing. |
+| <kbd>V</kbd> | **Seekers** | Four fast, invisible bolts chase one target and explode on it. They never break blocks. |
+| <kbd>Z</kbd> | **Health Steal** | Drains whoever you look at for 5 seconds and gives their health to you. Press again to let go. |
+| <kbd>B</kbd> | **Health Refresh** | Two rows of hearts at once. Whatever does not fit turns into golden hearts. |
+| <kbd>Left Alt</kbd> | **Thrusters** | Tap for a burst into the air, and keep holding to hover. The bursts recharge. |
+
+</details>
+
+<details>
+<summary><b>🗺️ How to get the power, step by step</b></summary>
+
+1. You need the Doom Mask. It is only found in ancient cities, and nothing else gives it.
+2. Dig deep under mountains, to about Y -50, and look for the deep dark: black sculk with blue lights. Ancient cities lie in it.
+3. Open every chest you find there. About 3 in 100 of the main chests hold the mask, so you may need more than one city.
+4. Sneak and stay off the sculk. Noise wakes the Warden, and it hits very hard.
+5. Wear the mask and press <kbd>H</kbd> to transform.
+
+**Losing it:** Take the mask off and you are yourself again. Becoming another hero drops it on the ground.
+
+</details>
+
+<p align="right"><a href="#ceezuns-heroes">⬆ back to the top</a></p>
+
+---
+
+### Thor
+
+<img src="images/heroes/thors_weapons.png" alt="Thor" width="100%">
+
+> There is one Stormbreaker in the world, and only one player is worthy of it. Thor wears no suit: the axe is the power, and while you hold it you have two rows of hearts.
+
+**Where:** Find the storm altar, within about 5,000 blocks of where the world starts. Right click the axe to start pulling it out.
+
+<details>
+<summary><b>⚡ Abilities</b></summary>
+
+| Key | Ability | What it does |
+| :---: | --- | --- |
+| <kbd>Left click</kbd> | **Axe Swings** | Three different swings in a row. The third is a two-handed smash that shocks up to three enemies. |
+| <kbd>R</kbd> | **Lightning Strike** | Raise the axe and call a bolt down on whatever you look at. |
+| <kbd>Right click</kbd> | **Lightning Beam** | Hold it for lightning straight out of the axe, which jumps on to two more enemies. |
+| <kbd>V</kbd> | **Throw and Recall** | Throws the axe through up to four enemies. Locked on to somebody, it chases them. Press again to call it back. |
+| <kbd>Z</kbd> | **Flight** | The axe pulls you through the air. Look to steer, sprint to go faster, sneak to hover. |
+| <kbd>B</kbd> | **Ground Slam** | Lifts you up and shows where you will land. Attack to dive, or sneak to cancel. |
+| Always on | **Odin Force** | Kill the Warden, the Wither and the Ender Dragon while you are worthy. The lightning turns gold and does twice the damage. |
+
+</details>
+
+<details>
+<summary><b>🗺️ How to get the power, step by step</b></summary>
+
+1. Look for the storm altar, within about 5,000 blocks of where the world starts.
+2. Right click Stormbreaker to start pulling it out of the altar.
+3. Carry it. There is only one, and it flies back to its altar when you die.
+
+**Losing it:** Stormbreaker is a weapon, so it goes with any other hero. When you die it flies back to its altar for the next person.
+
+</details>
+
+<p align="right"><a href="#ceezuns-heroes">⬆ back to the top</a></p>
+
+---
+
+### Wolverine
+
+<img src="images/heroes/wolverine.png" alt="Wolverine" width="100%">
+
+> Up close there is nobody worse to meet. He heals by himself, with or without the suit, and survives a killing blow once a minute.
+
+**Where:** Find the abandoned facility in the snow. Take the stairs down to the Weapon X tank and get in.
+
+<details>
+<summary><b>🐾 Abilities</b></summary>
+
+| Key | Ability | What it does |
+| :---: | --- | --- |
+| <kbd>U</kbd> | **Suit** | Puts the suit on, or takes it off. |
+| <kbd>X</kbd> | **Claws** | Claws out or in, with or without the suit. |
+| <kbd>R</kbd> | **Berserker Rage** | For 10 seconds you attack twice as fast, move faster and heal with every hit. The lower your health, the harder you hit. |
+| <kbd>Right click</kbd> | **Claw Lunge** | With an empty hand, leaps at a target up to 18 blocks away. A kill makes it ready again at once, so hold it to go through a whole group. |
+| <kbd>V</kbd> | **Feral Senses** | For 12 seconds you see everybody through walls, and the trail of where players have walked. |
+| <kbd>Z</kbd> | **Tornado Claws** | Drills forward through everybody in the way, and through soft blocks. |
+| <kbd>B</kbd> | **Skewer** | Both sets of claws hold a target for 2 seconds, then tear out for big damage that ignores armour. |
+
+</details>
+
+<details>
+<summary><b>🗺️ How to get the power, step by step</b></summary>
+
+1. Look for the abandoned facility in the snow.
+2. Heal up first, because the next part hurts.
+3. Take the stairs down to the Weapon X tank and get in.
+4. Press <kbd>U</kbd> to suit up.
+
+**Losing it:** Becoming another hero takes the powers away, and the tank is whole again.
+
+</details>
+
+<p align="right"><a href="#ceezuns-heroes">⬆ back to the top</a></p>
+
+---
+
+### Deadpool
+
+<img src="images/heroes/deadpool.png" alt="Deadpool" width="100%">
+
+> Katanas, pistols and no respect for your screen. A killing blow only makes him cross out "You Died", once a minute.
+
+**Where:** Find the apartment building with the neon taco, in plains, meadows, savannas, forests or deserts. His flat is at the top of the stairs. Right click the suit on its rack.
+
+<details>
+<summary><b>🌮 Abilities</b></summary>
+
+| Key | Ability | What it does |
+| :---: | --- | --- |
+| <kbd>U</kbd> | **Suit** | Puts the suit on, or takes it off. |
+| <kbd>Left click</kbd> | **Katanas** | Left click with an empty hand to cut with both katanas. |
+| <kbd>R</kbd> | **Maximum Effort** | For 8 seconds you dodge every attack and every hit is a critical one. Falling, fire and drowning still hurt. |
+| <kbd>Right click</kbd> | **Bang Bang** | With an empty hand: two pistols and 12 shots, then a reload. Hold it to keep shooting. |
+| <kbd>V</kbd> | **Katana Throw** | Throws both katanas. Press again to zip to the first one thrown, and once more for the second. |
+| <kbd>Z</kbd> | **Arm Off** | Cuts off his own arm, which goes and holds on to somebody's face. A new one grows back. |
+| <kbd>B</kbd> | **Comic Panel** | Everything around you stops for 4 seconds. Your hits are counted, and all land at once when it ends. |
+
+</details>
+
+<details>
+<summary><b>🗺️ How to get the power, step by step</b></summary>
+
+1. Look for the apartment building with the neon taco, in plains, meadows, savannas, forests or deserts.
+2. Climb the stairs to his flat at the top.
+3. Right click the suit on its rack.
+4. Press <kbd>U</kbd> to suit up.
+
+**Losing it:** Becoming another hero takes the powers away, and the suit is back on its rack.
+
+</details>
+
+<p align="right"><a href="#ceezuns-heroes">⬆ back to the top</a></p>
+
+---
+
+### Hulk
+
+<img src="images/heroes/hulk.png" alt="Hulk" width="100%">
+
+> One and a half times your size, and super fast when he sprints. Fighting and being hurt fill his rage. When it runs out he is Banner again, and worn out for a while.
+
+**Where:** Find the Gamma Lab, half buried in plains, deserts, forests or snow. Go in at the front and pull the lever at the reactor.
+
+<details>
+<summary><b>👊 Abilities</b></summary>
+
+| Key | Ability | What it does |
+| :---: | --- | --- |
+| <kbd>U</kbd> | **Banner and Back** | Turns back into Banner, or into the Hulk again. |
+| <kbd>Left click</kbd> | **Punches** | Left click. Nobody's bare hands hit harder, and the angrier he is the harder they hit. Every third punch is with both fists, and hurts everybody around as well. |
+| <kbd>R</kbd> | **Hulk Out, Worldbreaker** | As Banner: turns you into the Hulk. As a very angry Hulk: both fists into the ground. |
+| <kbd>Right click</kbd> | **Thunderclap** | With an empty hand: throws mobs back and turns arrows round. |
+| <kbd>V</kbd> | **Gamma Leap** | Leaps at whoever has the brackets, up to 48 blocks away, and slams them into the ground. Out of the sky as well, if they are flying. With nobody there he goes just as far, the way you look. |
+| <kbd>Z</kbd> | **Puny God** | Takes somebody by the leg and beats the ground with them. |
+| <kbd>B</kbd> | **Rip and Throw** | Tears a piece out of the ground and throws it. The world itself stays whole. |
+| <kbd>Space</kbd> | **Massive Jump** | Every jump goes about ten blocks up. Jump while you run and it launches you forwards more than forty as well. Coming down hurts everybody around you. The farther you fall, the harder it hits. Sneak and jump for a small hop. |
+
+</details>
+
+<details>
+<summary><b>🗺️ How to get the power, step by step</b></summary>
+
+1. Look for the Gamma Lab, half buried in plains, deserts, forests or snow.
+2. Go in at the front and pull the lever at the reactor.
+3. Press <kbd>U</kbd> to turn into the Hulk, and again to turn back.
+
+**Losing it:** Becoming another hero takes the powers away, and the reactor runs again.
+
+</details>
+
+<p align="right"><a href="#ceezuns-heroes">⬆ back to the top</a></p>
+
+---
+
+### Captain America
+
+<img src="images/heroes/captainamerica.png" alt="Captain America" width="100%">
+
+> 40 health, strength and speed. The fewer hearts he has left, the harder he hits and the faster he heals.
+
+**Where:** Find the Ridge Observatory in the mountains and use the storm chamber in the ball. His shield is somewhere else: frozen into a wall in the buried fort, in the snow.
+
+<details>
+<summary><b>🛡️ Abilities</b></summary>
+
+| Key | Ability | What it does |
+| :---: | --- | --- |
+| <kbd>U</kbd> | **Suit** | Puts the suit on, or takes it off. |
+| <kbd>Left click</kbd> | **Fists and Shield** | Left click: a punch, a kick and a shield bash, one after another. |
+| <kbd>R</kbd> | **Ricochet** | The shield goes from one enemy to the next, up to five, and back to your arm. The numbers show the order. |
+| <kbd>Right click</kbd> | **Block and Throw** | Hold the shield up to stop whatever comes from in front, and send arrows back. Left click while you block to throw it. The meter under the crosshair shows how much more it can take: blows and holding it up wear it down, and when it is empty you cannot block for 6 seconds. |
+| <kbd>V</kbd> | **Shield Charge** | Runs behind the shield, and everybody in the way flies aside. |
+| <kbd>Z</kbd> | **Vault Kick** | Both feet into somebody, who flies into the next one. Works without the shield. |
+| <kbd>B</kbd> | **Ground Slam** | Comes down on the ground with the shield and throws back everybody around. |
+
+</details>
+
+<details>
+<summary><b>🗺️ How to get the power, step by step</b></summary>
+
+1. Go to the mountains and find the Ridge Observatory.
+2. Use the storm chamber inside the ball. That gives you his powers.
+3. Press <kbd>U</kbd> to suit up.
+4. For the shield, go to the snow and find the buried fort. It is frozen into a wall there.
+
+**Losing it:** Becoming another hero puts the suit back in its chamber. The shield is an item, so you keep it.
+
+</details>
+
+<p align="right"><a href="#ceezuns-heroes">⬆ back to the top</a></p>
+
+---
+
+### Doctor Strange
+
+<img src="images/heroes/strange.png" alt="Doctor Strange" width="100%">
+
+> Portals, whips of light and a cloak with a mind of its own. He is better at a distance than up close.
+
+**Where:** Find the Turned Library, hanging over a round court in dark, birch and flower forests, swamps or jungles. Climb the stair and use the case with the cloak.
+
+<details>
+<summary><b>🔮 Abilities</b></summary>
+
+| Key | Ability | What it does |
+| :---: | --- | --- |
+| <kbd>U</kbd> | **Suit** | Weaves the suit on out of the amulet, and off again. |
+| <kbd>Left click</kbd> | **Whips** | Left click with an empty hand. They reach farther than an arm. |
+| <kbd>R</kbd> | **Portal** | Opens a portal where you look, or behind whoever you are locked on to. Anybody can go through, both ways. Press again to close it. |
+| <kbd>Right click</kbd> | **Shields of Light** | Hold it with empty hands. Nothing gets through from in front, but you walk slower. |
+| <kbd>V</kbd> | **Mirror Copies** | Four copies of you go for whoever you are locked on to. Press again to send them at somebody else. |
+| <kbd>Z</kbd> | **Turn Back Time** | Takes you back five seconds, to where you were and the health you had. |
+| <kbd>B</kbd> | **Whip Slam** | Both whips round somebody, up over your head and down on to the others. |
+| <kbd>Space in the air</kbd> | **Cloak** | Press jump in the air and the cloak carries you. Jump rises, sneak sinks, sprint is faster. It also catches you when you fall far. |
+
+</details>
+
+<details>
+<summary><b>🗺️ How to get the power, step by step</b></summary>
+
+1. Look for the Turned Library, hanging over a round court in dark, birch and flower forests, swamps or jungles.
+2. Climb the stair and use the case with the cloak.
+3. Press <kbd>U</kbd> to suit up. The first time, you get the Time Stone as well.
+
+**Losing it:** Becoming another hero takes the powers away, and the cloak is back in its case.
+
+</details>
+
+<p align="right"><a href="#ceezuns-heroes">⬆ back to the top</a></p>
+
+---
+
+### Black Panther
+
+<img src="images/heroes/panther.png" alt="Black Panther" width="100%">
+
+> His suit takes in every blow and gives it all back at once. Without it he still wears the necklace that it comes from.
+
+**Where:** Find the Panther Temple in savannas, jungles, badlands or plains, and walk in through the jaws. Eat the heart-shaped herb in the middle of the hall.
+
+<details>
+<summary><b>🐆 Abilities</b></summary>
+
+| Key | Ability | What it does |
+| :---: | --- | --- |
+| <kbd>U</kbd> | **Suit** | Runs out of the necklace over your body, and back into it. |
+| <kbd>Left click</kbd> | **Claws** | Left click with an empty hand: claws up, claws down, and a kick all the way round. |
+| <kbd>R</kbd> | **Kinetic Release** | Lets out everything the suit has taken in, all around you. The fuller it is, the farther and harder it hits. |
+| <kbd>Right click</kbd> | **Spear** | Throws the spear at whoever you are locked on to. Press again to call it back, and it hurts on its way out. |
+| <kbd>V</kbd> | **Pounce** | Pins somebody to the ground, rakes them, and springs off backwards. Anybody who is flying is held and raked up in the air. |
+| <kbd>Z</kbd> | **Panther Senses** | Everybody near is outlined through walls, and you are faster. |
+| <kbd>B</kbd> | **Brace** | Hold it to cross your arms. Nothing hurts you, and the suit takes it all in. |
+
+</details>
+
+<details>
+<summary><b>🗺️ How to get the power, step by step</b></summary>
+
+1. Look for the Panther Temple in savannas, jungles, badlands or plains.
+2. Walk in through the jaws.
+3. Eat the heart-shaped herb in the middle of the hall.
+4. Press <kbd>U</kbd> to suit up.
+
+**Losing it:** Becoming another hero takes the powers away, and the herb grows again.
+
+</details>
+
+<p align="right"><a href="#ceezuns-heroes">⬆ back to the top</a></p>
+
+---
+
+### Ant-Man
+
+<img src="images/heroes/antman.png" alt="Ant-Man" width="100%">
+
+> Tiny and hard to hit, or five times as tall as a player. The ants help out as well.
+
+**Where:** Find the Pym Lab, a steel and glass ant as big as a house, in plains, forests, taiga, savannas or deserts. Go in under its head and take the tiny suit from the glass case.
+
+<details>
+<summary><b>🐜 Abilities</b></summary>
+
+| Key | Ability | What it does |
+| :---: | --- | --- |
+| <kbd>U</kbd> | **Suit** | Throws the tiny suit up, grows it and steps in. Press again and it shrinks back into your hand. |
+| <kbd>Left click</kbd> | **Fists** | Left click with an empty hand: a straight punch, a hook, and an uppercut that you shrink and grow behind. |
+| <kbd>R</kbd> | **Shrink** | Small, and back again. You are faster, you hit harder and most mobs miss you. |
+| <kbd>Right click</kbd> | **Pym Disc** | Makes a target a quarter of its size, slow and weak for 9 seconds. Not the Ender Dragon, the Wither or the Warden. |
+| <kbd>V</kbd> | **Giant** | A giant for up to 22 seconds. Long arms, blows that hit everybody around, and a stomp when you land from a jump. |
+| <kbd>Z</kbd> | **Flying Ant** | Calls a flying ant and rides it wherever you look. Jump goes up, sneak goes down. Press again to get off. |
+| <kbd>B</kbd> | **Ant Swarm** | Your ants swarm over a target, bite it and slow it down. |
+
+</details>
+
+<details>
+<summary><b>🗺️ How to get the power, step by step</b></summary>
+
+1. Look for the Pym Lab, a steel and glass ant as big as a house, in plains, forests, taiga, savannas or deserts.
+2. Go in under its head.
+3. Take the tiny suit from the glass case.
+4. Press <kbd>U</kbd> to suit up.
+
+**Losing it:** Becoming another hero takes the powers away, and the suit is back in its case.
+
+</details>
+
+<p align="right"><a href="#ceezuns-heroes">⬆ back to the top</a></p>
+
+---
+
+### God Emperor Doom
+
+<img src="images/heroes/godemperordoom.png" alt="God Emperor Doom" width="100%">
+
+> The strongest there is. He brings everybody to their knees, tears the ground out of the earth and rules from a throne room in a world of its own.
+
+**Where:** Stop an incursion. One of the players who fought in it, chosen at random, is given his white mask. Put it on to become him.
+
+<details>
+<summary><b>👑 Abilities</b></summary>
+
+| Key | Ability | What it does |
+| :---: | --- | --- |
+| <kbd>R</kbd> | **Kneel** | Everyone within 64 blocks is forced to their knees. It stops whatever move they are in the middle of. They cannot move or attack for 4 seconds, and whoever flies is pulled down without being hurt by the fall. |
+| <kbd>Right click</kbd> | **Judgement** | A white beam from the sky, up to 60 blocks away. It follows them and keeps hitting until they have 4 hearts left. If they have 4 hearts or less when you use it, it kills them. |
+| <kbd>V</kbd> | **Doombots** | Touch the ground, and three huge Doombots climb out of white portals and fight for you for 20 seconds. Each has 150 hearts and hits hard enough to send people flying. Look at one and press again to swap places with it. |
+| <kbd>Z</kbd> | **Stolen Power** | Aim at another hero to take three of their five abilities, chosen at random, for 15 seconds. An evil hero loses the one attack it has. |
+| <kbd>B</kbd> | **Battleworld** | Tears the ground for 20 blocks around into the sky with everybody on it. Nobody can leave, and every evil hero and 6 Doombots come for the one you chose, while you float outside and watch. After 5 seconds everything that stands on it starts to fall apart and every cave in it fills up, and within a minute it is flat: nobody can hide. You cannot attack or be hurt until it ends. It lasts until that one is dead or only 2 of the evil heroes are left. Then it breaks, hurts everybody else on it, and the real ground with its buildings is just as it was. |
+| <kbd>G</kbd> | **Throne Room** | Takes you to your throne room, where only you can attack, build or use anything. Visitors can only look, and go home when you leave. Press again to go back to where you were. You can leave for it once a minute, and come back any time. |
+| <kbd>Space ×2</kbd> | **Flight** | Jump twice to fly, and again to stop. Sprint to go faster. Standing still in the air, he crosses his arms. |
+| Always on | **Unbowed** | Always on. When a lot of damage hits him in a few seconds, he blasts everybody around him away and gets 6 hearts back, at most every 12 seconds. When something slows or holds him, such as Spider-Man's web, he has a 70% chance to break free. |
+
+</details>
+
+<details>
+<summary><b>🗺️ How to get the power, step by step</b></summary>
+
+1. Craft an Incursion Beacon and start an incursion with it. The Incursions page has every step.
+2. Fly to the other Earth, break the five anchors and then the core before time runs out.
+3. When it is stopped, one of the players who were up there is chosen at random and is given the white mask. If you fight alone, it is always you.
+4. It is put in your inventory once you are home again. Keep a slot free for it.
+5. Wear it on your head to become God Emperor Doom. Press <kbd>G</kbd> to go to your throne room.
+
+**Losing it:** Take the mask off and you are yourself again. If you die or become another hero it falls to the ground.
+
+</details>
+
+<p align="right"><a href="#ceezuns-heroes">⬆ back to the top</a></p>
+
+## The Infinity Saga
+
+<p align="center"><img src="images/section-saga.png" alt="the infinity saga" width="100%"></p>
+
+1. Do every quest in Avengers, Street Level, Science & Magic and Know Your Enemy. The order is up to you.
+2. Each finished quest stays finished, even when you become somebody else or die.
+3. When the last one is done, the Infinity Gauntlet is yours.
+4. Hold it and use it to set the stones you carry. Sneak and use it to choose the next stone.
+
+| Stone | Power | What it does | Where |
+| --- | --- | --- | --- |
+| 🔵 **Space** | Teleport | Teleports you to where you look, up to 48 blocks away. Ready again after 6 seconds. | The vault under Captain America's fort |
+| 🟡 **Mind** | Mind control | Look at a monster and it fights for you for 30 seconds. Players are dazed instead. Ready again after 30 seconds. | Four guards in Wolverine's facility |
+| 🔴 **Reality** | Change what is real | Turns the monster you look at into a chicken. Players float and cannot see. It does not work on bosses, the Warden or named mobs. Ready again after 20 seconds. | Hunt coming soon |
+| 🟣 **Power** | Raw power | A huge blast where you look, up to 40 blocks away. It does not break blocks. Ready again after 15 seconds. | Hunt coming soon |
+| 🟢 **Time** | Stop time | Freezes every mob and projectile within 14 blocks for 6 seconds. Players are slowed. Ready again after 40 seconds. | Suit up as Dr Strange |
+| 🟠 **Soul** | Take life | Takes life from every enemy within 12 blocks and gives you half of it as health. Ready again after 25 seconds. | Hunt coming soon |
+
+These times are for a stone in the gauntlet. In your bare hand a stone takes half as long again. With all six in the gauntlet, each takes only half the time. There is only ever one of each stone in a world.
+
+<details>
+<summary><b>🟢 How to get the Time Stone</b></summary>
+
+1. Become Doctor Strange. Science & Magic shows you how.
+2. Put his suit on for the first time.
+3. The amulet opens and gives you the stone.
+4. Hold the gauntlet and use it to set the stone.
+5. There is only one in the whole world. If another player has it, you have to get it from them.
+6. If it is ever destroyed, the amulet gives a new one the next time Doctor Strange suits up.
+
+</details>
+
+<details>
+<summary><b>🔵 How to get the Space Stone</b></summary>
+
+1. Go to Captain America's buried fort in the snow. It is where his shield is frozen into a wall.
+2. Blue light shines out of the floor in the middle of the hall. Right click that plate, or stand on it and press <kbd>Sneak</kbd>.
+3. The plate sinks and becomes a stair. Go down it, or jump down the well in the middle: you fall slowly.
+4. Walk up to the stone. A thief comes out of a gate and takes it.
+5. The thief teleports whenever you come close or hit too early. That tires them out.
+6. When white rings close in on them they are out of breath. Hit them then. Any attack counts.
+7. Dodge the blue beams or hide behind a post, and step out of the ring on the floor before it drops you from the ceiling.
+8. Do that three times and they let the stone go. If you die or leave, they put it back and you can try again.
+9. There is only one in the whole world. In a group it goes to whoever lands the third hit.
+10. If it is ever destroyed, it appears in the vault again and the thief comes back for it.
+
+</details>
+
+<details>
+<summary><b>🟡 How to get the Mind Stone</b></summary>
+
+1. Go to Wolverine's abandoned facility in the snow. It is the glass dome with four wings.
+2. Somebody floats over the middle of the hall with the stone: the Handler. Nothing can hurt them yet.
+3. Gold threads run from the Handler to four guards, one in each wing. Follow a thread to find its guard.
+4. Fight each guard until the gold crown breaks. They are not killed, they are free. The top of the screen counts them, 0/4 to 4/4.
+5. Gold light on the floor shows where the next blow lands. Step off round marks and out of the arrows, jump over rings, and move once a thin beam stops following you.
+6. With all four free, go back to the hall. The Handler wakes up and takes one guard back.
+7. Free that guard again. The thread tears and the Handler falls to the floor. When white rings close in on them, hit them. Any attack counts.
+8. Do that three times. The third time there are two guards at once.
+9. The stone flies into your hands. In a group it goes to whoever lands the third hit.
+10. Freed guards stay free if you leave or die. The fight with the Handler starts again from 0/3.
+11. There is only one in the whole world. If it is ever destroyed, the Handler has it again and the guards are back under control.
+
+</details>
+
+## Incursions
+
+<p align="center"><img src="images/section-incursions.png" alt="incursions" width="100%"></p>
+
+An incursion never starts by itself: somebody has to bring it down. Stop one, and one of the players who fought in it becomes **God Emperor Doom**.
+
+<details>
+<summary><b>🌍 How an incursion works, step by step</b></summary>
+
+1. Craft an Incursion Beacon: obsidian in the corners, diamonds above and below, an ender eye between a lapis block and a redstone block.
+2. Hold it and keep <kbd>Right click</kbd> pressed for three seconds. Another Earth comes down where you look, and you have 20 minutes.
+3. You have to fly: go straight up out of the sky, then across to the other Earth. Iron Man, Thor, Doctor Strange and Ant-Man on his ant can do it.
+4. As soon as one player gets there, everybody on the server is pulled there too, straight on to the ground.
+5. Break the five anchors on the other Earth. While a gold shield is up they cannot be hurt.
+6. At least three evil heroes with red eyes guard each anchor, and one of them is an elite with a gold ring: twice the health, and two attacks in a row. A red line on you means an attack is coming, and it follows you however fast you go: get behind a wall, or beat them first. Beat one and you have about 14 seconds before the next one comes.
+7. Nukes fall all through the fight. You get a warning and a big red ring on the ground: you have four and a half seconds to get out of it, and flying low over it does not help. They come faster, and several at once, the more anchors you break.
+8. Then destroy the core in the middle. Elite Evil Doctor Doom is there with at least three others.
+9. Every incursion you stop makes the next one harder. More players bring more evil heroes, so go together.
+10. Each defends itself: Spider-Man dodges, Captain America blocks from the front, Strange steps through a portal, Doom puts up a green barrier, Black Panther gives stored blows back, and Wolverine and Deadpool heal if you leave them alone. Most of them cannot defend while they wind up an attack, so hit them then. Below half health they hardly rest.
+11. If time runs out you wake up on the other Earth with everything you carry. Hold the beacon and sneak there to go home.
+12. Stop it, and one of the players who fought up there, chosen at random, is given the mask of God Emperor Doom.
+
+</details>
+
+## Items
+
+- **Stormbreaker**: Whoever carries it has the powers of Thor: lightning, flight and throwing the axe. There is only one in the world.
+- **Captain America's shield**: Hold <kbd>Right click</kbd> to block. Anyone can block with it and throw it, but his other moves need his powers. You keep it when you become another hero.
+- **Doom Mask**: Wear it to become Doctor Doom, with his beam, seekers, thrusters and Health Steal. Take it off and you are yourself again.
+- **God Emperor Doom's mask**: Wear it to become God Emperor Doom. Take it off and you are yourself again.
+- **Reactor**: Whoever carries it owns the Iron Man suit. Drop it or lose it, and somebody else can take the suit.
+- **War Machine's Reactor**: Whoever carries it owns the War Machine suit. It burns red, so nobody mixes it up with Iron Man's.
+- **Incursion Beacon**: Hold <kbd>Right click</kbd> for three seconds to bring another Earth down on yours. It is not used up. On another Earth, hold <kbd>Sneak</kbd> and <kbd>Right click</kbd> to go home.
+- **Showcase**: Press <kbd>Right click</kbd> on it to choose what to stow. A suit goes onto the armour stand, and a weapon into a glass case. A stowed suit comes off you with all its powers, so you can stow one and become somebody else. Suit up from the showcase to get it back. If you have another suit by then, the two swap places. It cannot be broken while something is in it, and anybody can use it, so mind who you let in.
+- **AirPods**: Press <kbd>Right click</kbd> to open them, paste a YouTube link and press Load. Everyone within 48 blocks hears it at the same moment you do, and it gets quieter the further away they are. They need no AirPods of their own. The music goes on when you close the screen, and pauses if you stop carrying them. Iron Man's suit has them built in: press Music in his scanner. If you play something yourself, you hear yours and not theirs. The Jukebox slider in the sound settings sets how loud it is, and a button in the AirPods screen turns other people's music off. The first time you hear any, the game fetches its music player, about 155 MB. Some videos cannot be played because their owner does not allow it.
+
+They are all in the creative tab **Ceezun's Heroes**.
+
+## Commands
+
+There is one, for operators: `/ceezunheroes`. Press <kbd>Tab</kbd> after it to see what it can do, such as giving a power, taking it away, or placing a building:
+
+```
+/ceezunheroes warmachine suit on <player>
+/ceezunheroes warmachine mansion place
+/ceezunheroes thor give <player>
+```
+
+## Questions
+
+<details>
+<summary><b>I cannot find a building</b></summary>
+
+Buildings only appear in land that nobody has been to yet, so in an older world you have to travel. An operator can also place one with `/ceezunheroes`.
+
+</details>
+
+<details>
+<summary><b>The game refuses to start with it</b></summary>
+
+Check that you have Fabric API for Minecraft 26.3, and take out the old separate jars (`spiderman`, `iron_suit`, `drdoommod`, `thors_weapons`, `wolverine`, `airpods`): they are all in this one now.
+
+</details>
+
+<details>
+<summary><b>I found something broken</b></summary>
+
+[Tell me about it](https://github.com/CallumPainX1/ceezuns-heroes/issues) with what you did, what happened, and the file `logs/latest.log` from your game folder.
+
+</details>
+
+## Credits
+
+- Stormbreaker model and texture: **Szombie**
+- Shield model and texture: **LynusCorridor6942**
+- Music player: [MCEF Modern](https://github.com/DimasKama/mcef-modern), LGPL-2.1
+
+<sub>A fan project, made for fun. It is not made, approved or supported by Marvel, Disney, Mojang or Microsoft, and the characters belong to their owners.</sub>
