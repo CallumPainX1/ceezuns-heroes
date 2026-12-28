@@ -276,9 +276,9 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/thor.png" alt="Thor" width="100%">
 
-> 40 health and the hammer Mjolnir, which only somebody worthy can lift. Lightning takes you wherever it lands, and the Bifrost takes everybody around you. With the Odin Force, every power does three times the damage and comes back twice as fast.
+> Two rows of hearts, with the suit on or with Mjolnir in your hand, and only somebody worthy can lift that hammer. Lightning takes you wherever it lands, and the Bifrost takes everybody around you. With the Odin Force, every power does three times the damage and comes back twice as fast.
 
-**Where:** First be worthy: defeat 200 mobs with Stormbreaker. Then find the rune site, within about 4,500 blocks of where the world starts, and right click Mjolnir on its stone. Until you are worthy it does not move.
+**Where:** First be worthy: craft a Rune of Worthiness and right click with it, or defeat 200 mobs with Stormbreaker. Then find the rune site, within about 4,500 blocks of where the world starts, and right click Mjolnir on its stone. Until you are worthy it does not move.
 
 <details>
 <summary><b>🔨 Abilities</b></summary>
@@ -299,7 +299,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 <details>
 <summary><b>🗺️ How to get the power, step by step</b></summary>
 
-1. Get Stormbreaker and defeat 200 mobs with it. Thor's page in the heroes menu shows how far you are.
+1. Be worthy. The quick way is a Rune of Worthiness: craft it and right click with it. The other way is to defeat 200 mobs with Stormbreaker, and Thor's page shows how far you are.
 2. Look for the rune site, within about 4,500 blocks of where the world starts. A thin column of light stands over it.
 3. Right click Mjolnir. The runes light up one after the other, and it comes with you.
 
@@ -716,6 +716,7 @@ An incursion never starts by itself: somebody has to bring it down. Stop one, an
 
 - **Stormbreaker**: Whoever carries it has the powers of Thor: lightning, flight and throwing the axe. There is only one in the world.
 - **Mjolnir**: Whoever lifts it becomes Thor. Nobody else can move it, wherever it lies. There is only one in the world.
+- **Rune of Worthiness**: Right click with it and you are worthy for good, even after you die. From then on you can pick Mjolnir up as easily as Stormbreaker. It is used up.
 - **Captain America's shield**: Hold <kbd>Right click</kbd> to block. Anyone can block with it and throw it, but his other moves need his powers. You keep it when you become another hero.
 - **Doom Mask**: Wear it to become Doctor Doom, with his beam, seekers, thrusters and Health Steal. Take it off and you are yourself again.
 - **God Emperor Doom's mask**: Wear it to become God Emperor Doom. Take it off and you are yourself again.
@@ -734,8 +735,9 @@ There is one, for operators: `/ceezunheroes`. Press <kbd>Tab</kbd> after it to s
 ```
 /ceezunheroes warmachine suit on <player>
 /ceezunheroes warmachine mansion place
-/ceezunheroes thor give <player>
+/ceezunheroes stormbreaker give <player>
 /ceezunheroes mjolnir give <player>
+/ceezunheroes mjolnir rune <player>
 ```
 
 ## Questions
