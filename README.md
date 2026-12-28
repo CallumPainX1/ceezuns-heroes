@@ -5,7 +5,7 @@
 
 # Ceezun's Heroes
 
-**13 heroes, one mod, one jar.** Find their powers in your world, collect the Infinity Stones and stop another Earth from falling on yours.
+**14 heroes, one mod, one jar.** Find their powers in your world, collect the Infinity Stones and stop another Earth from falling on yours.
 
 [![Latest version](https://img.shields.io/github/v/release/CallumPainX1/ceezuns-heroes?style=for-the-badge&label=version&color=e62429)](https://github.com/CallumPainX1/ceezuns-heroes/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/CallumPainX1/ceezuns-heroes/total?style=for-the-badge&color=f0a030)](https://github.com/CallumPainX1/ceezuns-heroes/releases)
@@ -67,10 +67,10 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <table>
 <tr><td width="33%" align="center"><a href="#spider-man"><img src="images/heroes/spiderman.png" alt="Spider-Man"></a><br><b>Spider-Man</b><br><sub>Bitten by a radioactive spider</sub></td><td width="33%" align="center"><a href="#iron-man"><img src="images/heroes/ironman.png" alt="Iron Man"></a><br><b>Iron Man</b><br><sub>A flight suit powered by the Reactor</sub></td><td width="33%" align="center"><a href="#war-machine"><img src="images/heroes/warmachine.png" alt="War Machine"></a><br><b>War Machine</b><br><sub>Tony Stark's tech, painted for war</sub></td></tr>
-<tr><td width="33%" align="center"><a href="#dr-doom"><img src="images/heroes/drdoommod.png" alt="Dr Doom"></a><br><b>Dr Doom</b><br><sub>Sorcerer-king in an iron mask</sub></td><td width="33%" align="center"><a href="#thor"><img src="images/heroes/thors_weapons.png" alt="Thor"></a><br><b>Thor</b><br><sub>Worthy of Stormbreaker</sub></td><td width="33%" align="center"><a href="#wolverine"><img src="images/heroes/wolverine.png" alt="Wolverine"></a><br><b>Wolverine</b><br><sub>He always heals</sub></td></tr>
-<tr><td width="33%" align="center"><a href="#deadpool"><img src="images/heroes/deadpool.png" alt="Deadpool"></a><br><b>Deadpool</b><br><sub>He knows he is in a game</sub></td><td width="33%" align="center"><a href="#hulk"><img src="images/heroes/hulk.png" alt="Hulk"></a><br><b>Hulk</b><br><sub>The angrier he gets, the harder he hits</sub></td><td width="33%" align="center"><a href="#captain-america"><img src="images/heroes/captainamerica.png" alt="Captain America"></a><br><b>Captain America</b><br><sub>The shield always comes back</sub></td></tr>
-<tr><td width="33%" align="center"><a href="#doctor-strange"><img src="images/heroes/strange.png" alt="Doctor Strange"></a><br><b>Doctor Strange</b><br><sub>Master of the mystic arts</sub></td><td width="33%" align="center"><a href="#black-panther"><img src="images/heroes/panther.png" alt="Black Panther"></a><br><b>Black Panther</b><br><sub>The suit remembers every hit</sub></td><td width="33%" align="center"><a href="#ant-man"><img src="images/heroes/antman.png" alt="Ant-Man"></a><br><b>Ant-Man</b><br><sub>Any size he likes</sub></td></tr>
-<tr><td width="33%" align="center"><a href="#god-emperor-doom"><img src="images/heroes/godemperordoom.png" alt="God Emperor Doom"></a><br><b>God Emperor Doom</b><br><sub>He sits above every world</sub></td></tr>
+<tr><td width="33%" align="center"><a href="#dr-doom"><img src="images/heroes/drdoommod.png" alt="Dr Doom"></a><br><b>Dr Doom</b><br><sub>Sorcerer-king in an iron mask</sub></td><td width="33%" align="center"><a href="#stormbreaker"><img src="images/heroes/thors_weapons.png" alt="Stormbreaker"></a><br><b>Stormbreaker</b><br><sub>Forged in a dying star</sub></td><td width="33%" align="center"><a href="#thor"><img src="images/heroes/thor.png" alt="Thor"></a><br><b>Thor</b><br><sub>Whosoever holds this hammer</sub></td></tr>
+<tr><td width="33%" align="center"><a href="#wolverine"><img src="images/heroes/wolverine.png" alt="Wolverine"></a><br><b>Wolverine</b><br><sub>He always heals</sub></td><td width="33%" align="center"><a href="#deadpool"><img src="images/heroes/deadpool.png" alt="Deadpool"></a><br><b>Deadpool</b><br><sub>He knows he is in a game</sub></td><td width="33%" align="center"><a href="#hulk"><img src="images/heroes/hulk.png" alt="Hulk"></a><br><b>Hulk</b><br><sub>The angrier he gets, the harder he hits</sub></td></tr>
+<tr><td width="33%" align="center"><a href="#captain-america"><img src="images/heroes/captainamerica.png" alt="Captain America"></a><br><b>Captain America</b><br><sub>The shield always comes back</sub></td><td width="33%" align="center"><a href="#doctor-strange"><img src="images/heroes/strange.png" alt="Doctor Strange"></a><br><b>Doctor Strange</b><br><sub>Master of the mystic arts</sub></td><td width="33%" align="center"><a href="#black-panther"><img src="images/heroes/panther.png" alt="Black Panther"></a><br><b>Black Panther</b><br><sub>The suit remembers every hit</sub></td></tr>
+<tr><td width="33%" align="center"><a href="#ant-man"><img src="images/heroes/antman.png" alt="Ant-Man"></a><br><b>Ant-Man</b><br><sub>Any size he likes</sub></td><td width="33%" align="center"><a href="#god-emperor-doom"><img src="images/heroes/godemperordoom.png" alt="God Emperor Doom"></a><br><b>God Emperor Doom</b><br><sub>He sits above every world</sub></td></tr>
 </table>
 
 ### Spider-Man
@@ -132,7 +132,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | <kbd>Z</kbd> | **Catch and Slam** | Fly flat out at whoever is in the brackets, grab them and carry them where you look. Fly them into a wall or the ground, or press it again to dive. You only have them for 3 seconds: after that the suit takes you both down. |
 | <kbd>B</kbd> | **HUD Overload** | Hack whoever is in the brackets. For 10 seconds about half of their attacks go wrong, and they never know which. Does nothing to Doctor Doom, God Emperor Doom or whoever holds the Stormbreaker or an Infinity Stone: there is nothing in them to hack. |
 | <kbd>Space ×2</kbd> | **Flight** | Press jump twice to fly. Look where you want to go, sprint to boost, sneak to brake and hover. |
-| <kbd>Y</kbd> | **Scanner** | Searches for buildings and biomes, and puts waypoints on your helmet display. Its Music button opens the suit's own speakers: paste a YouTube link and everyone within 48 blocks hears it, no AirPods needed. |
+| <kbd>Y</kbd> | **Scanner** | Searches for buildings and biomes, and puts waypoints on your helmet display. Its Music button opens the suit's own speakers: paste a YouTube link and everyone within 48 blocks hears it, no AirPods needed. Its Options button has a switch for night vision and one for every part of the display. |
 
 </details>
 
@@ -172,7 +172,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | <kbd>B</kbd> | **Airstrike** | Point at a spot up to 80 blocks away, or at whoever is in the brackets. A second later nine missiles come down in a line across it. The mark follows a locked target, and a few of the missiles go after them. |
 | <kbd>G</kbd> | **Repulsor** | Blasts from the palms with an empty hand. There is no cooldown, so keep tapping, but aim well: they only bend a little towards whoever is close to your crosshair. A single blast is light and does not slow anybody down. Keep the key down for a second longer and let go to fire both at once. |
 | <kbd>Space ×2</kbd> | **Flight** | Press jump twice to fly. Look where you want to go, sprint to boost, sneak to brake and hover. |
-| <kbd>Y</kbd> | **Scanner** | Opens his own menu. Ores: switch on the ones you want and they light up through walls within 20 blocks. Players: click anybody and a live ping follows them on your display, with their distance and direction. Block ESP: search for any block and see it through walls. The Music button opens the suit's own speakers. |
+| <kbd>Y</kbd> | **Scanner** | Opens his own menu. Ores: switch on the ones you want and they light up through walls within 20 blocks. Players: click anybody and a live ping follows them on your display, with their distance and direction. Block ESP: search for any block and see it through walls. The Music button opens the suit's own speakers. The Options button has a switch for night vision and one for every part of the display. |
 
 </details>
 
@@ -234,11 +234,11 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 ---
 
-### Thor
+### Stormbreaker
 
-<img src="images/heroes/thors_weapons.png" alt="Thor" width="100%">
+<img src="images/heroes/thors_weapons.png" alt="Stormbreaker" width="100%">
 
-> There is one Stormbreaker in the world, and only one player is worthy of it. Thor wears no suit: the axe is the power, and while you hold it you have two rows of hearts.
+> There is one Stormbreaker in the world, and anybody can pick it up. It is a weapon and not a suit, and while you hold it you have two rows of hearts.
 
 **Where:** Find the storm altar, within about 5,000 blocks of where the world starts. Right click the axe to start pulling it out.
 
@@ -250,10 +250,10 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | <kbd>Left click</kbd> | **Axe Swings** | Three different swings in a row. The third is a two-handed smash that shocks up to three enemies. |
 | <kbd>R</kbd> | **Lightning Strike** | Raise the axe and call a bolt down on whatever you look at. |
 | <kbd>Right click</kbd> | **Lightning Beam** | Hold it for lightning straight out of the axe, which jumps on to two more enemies. |
-| <kbd>V</kbd> | **Throw and Recall** | Throws the axe through up to four enemies. Locked on to somebody, it chases them. Press again to call it back. |
+| <kbd>V</kbd> | **Throw and Recall** | Throws the axe through up to four enemies. Locked on to somebody, it chases them. Press again while it is flying to call it back. |
 | <kbd>Z</kbd> | **Flight** | The axe pulls you through the air. Look to steer, sprint to go faster, sneak to hover. |
 | <kbd>B</kbd> | **Ground Slam** | Lifts you up and shows where you will land. Attack to dive, or sneak to cancel. |
-| Always on | **Odin Force** | Kill the Warden, the Wither and the Ender Dragon while you are worthy. The lightning turns gold and does twice the damage. |
+| Always on | **Odin Force** | Kill the Warden, the Wither and the Ender Dragon with Stormbreaker or Mjolnir: both count towards the same Odin Force. The lightning turns gold and does three times the damage, swings do twice as much, and every ability comes back twice as fast. |
 
 </details>
 
@@ -262,9 +262,48 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 1. Look for the storm altar, within about 5,000 blocks of where the world starts.
 2. Right click Stormbreaker to start pulling it out of the altar.
-3. Carry it. There is only one, and it flies back to its altar when you die.
+3. Carry it. There is only one, and if you drop it or die, anybody can pick it up.
 
-**Losing it:** Stormbreaker is a weapon, so it goes with any other hero. When you die it flies back to its altar for the next person.
+**Losing it:** Stormbreaker goes with any hero. If you drop it or die, it lies where it fell and the next person can take it.
+
+</details>
+
+<p align="right"><a href="#ceezuns-heroes">⬆ back to the top</a></p>
+
+---
+
+### Thor
+
+<img src="images/heroes/thor.png" alt="Thor" width="100%">
+
+> 40 health and the hammer Mjolnir, which only somebody worthy can lift. Lightning takes you wherever it lands, and the Bifrost takes everybody around you. With the Odin Force, every power does three times the damage and comes back twice as fast.
+
+**Where:** First be worthy: defeat 200 mobs with Stormbreaker. Then find the rune site, within about 4,500 blocks of where the world starts, and right click Mjolnir on its stone. Until you are worthy it does not move.
+
+<details>
+<summary><b>🔨 Abilities</b></summary>
+
+| Key | Ability | What it does |
+| :---: | --- | --- |
+| <kbd>U</kbd> | **Suit** | Lightning puts the suit on you, or takes it off. |
+| <kbd>Left click</kbd> | **Hammer Blows** | Left click: one down on them and one back across, with lightning on the head of the hammer. |
+| <kbd>R</kbd> | **Bring the Storm** | Slams Mjolnir into the ground and brings a thunderstorm over everything within 25 blocks for 12 seconds. Every second lightning strikes somebody in it, and as long as you stay inside you can fly: jump takes off and goes up, sneak goes down. |
+| <kbd>Right click</kbd> | **Ride the Lightning** | Throws Mjolnir up to 80 blocks. Right click again while it is out, and you turn into lightning and appear where it is. Locked on to somebody, it chases them. |
+| <kbd>V</kbd> | **Home Run** | Hold the key to wind up, for up to 2 seconds, and let go to swing. A full swing sends them 30 blocks into the sky with a thunderclap. Ride the Lightning gets you up there after them. |
+| <kbd>Z</kbd> | **Bifrost** | The rainbow comes down and lifts you and everybody within 4 blocks into the sky. Look at a place up to 100 blocks away and click to crash down there. Friends land unhurt. Sneak to go back down where you were. |
+| <kbd>B</kbd> | **Thunder Cage** | Mjolnir stands in the ground, and six pillars of lightning rise around it. Whoever is inside cannot get out for 7 seconds, and the edge hurts and throws them back in. |
+| Always on | **Odin Force** | The same one that Stormbreaker has: kill the Warden, the Wither and the Ender Dragon with either weapon. The lightning turns gold and does three times the damage, blows do twice as much, and every power comes back twice as fast. |
+
+</details>
+
+<details>
+<summary><b>🗺️ How to get the power, step by step</b></summary>
+
+1. Get Stormbreaker and defeat 200 mobs with it. Thor's page in the heroes menu shows how far you are.
+2. Look for the rune site, within about 4,500 blocks of where the world starts. A thin column of light stands over it.
+3. Right click Mjolnir. The runes light up one after the other, and it comes with you.
+
+**Losing it:** Becoming another hero takes the suit off you and sends Mjolnir back to its stone. You stay worthy, so you can lift it again. If you die, it lies where you fell and waits for you.
 
 </details>
 
@@ -676,6 +715,7 @@ An incursion never starts by itself: somebody has to bring it down. Stop one, an
 ## Items
 
 - **Stormbreaker**: Whoever carries it has the powers of Thor: lightning, flight and throwing the axe. There is only one in the world.
+- **Mjolnir**: Whoever lifts it becomes Thor. Nobody else can move it, wherever it lies. There is only one in the world.
 - **Captain America's shield**: Hold <kbd>Right click</kbd> to block. Anyone can block with it and throw it, but his other moves need his powers. You keep it when you become another hero.
 - **Doom Mask**: Wear it to become Doctor Doom, with his beam, seekers, thrusters and Health Steal. Take it off and you are yourself again.
 - **God Emperor Doom's mask**: Wear it to become God Emperor Doom. Take it off and you are yourself again.
@@ -695,6 +735,7 @@ There is one, for operators: `/ceezunheroes`. Press <kbd>Tab</kbd> after it to s
 /ceezunheroes warmachine suit on <player>
 /ceezunheroes warmachine mansion place
 /ceezunheroes thor give <player>
+/ceezunheroes mjolnir give <player>
 ```
 
 ## Questions
@@ -722,7 +763,7 @@ Check that you have Fabric API for Minecraft 26.3, and take out the old separate
 
 ## Credits
 
-- Stormbreaker model and texture: **Szombie**
+- Stormbreaker and Mjolnir models and textures: **Szombie**
 - Shield model and texture: **LynusCorridor6942**
 - Music player: [MCEF Modern](https://github.com/DimasKama/mcef-modern), LGPL-2.1
 
