@@ -5,7 +5,7 @@
 
 # Ceezun's Heroes
 
-**14 heroes, one mod, one jar.** Find their powers in your world, collect the Infinity Stones and stop another Earth from falling on yours.
+**16 heroes, one mod, one jar.** Find their powers in your world, collect the Infinity Stones and stop another Earth from falling on yours.
 
 [![Latest version](https://img.shields.io/github/v/release/CallumPainX1/ceezuns-heroes?style=for-the-badge&label=version&color=e62429)](https://github.com/CallumPainX1/ceezuns-heroes/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/CallumPainX1/ceezuns-heroes/total?style=for-the-badge&color=f0a030)](https://github.com/CallumPainX1/ceezuns-heroes/releases)
@@ -66,11 +66,12 @@ You are one hero at a time: a new power takes the old one away. Every hero locks
 Change them under Options → Controls. The ones on this page are the ones it comes with.
 
 <table>
-<tr><td width="33%" align="center"><a href="#spider-man"><img src="images/heroes/spiderman.png" alt="Spider-Man"></a><br><b>Spider-Man</b><br><sub>Bitten by a radioactive spider</sub></td><td width="33%" align="center"><a href="#iron-man"><img src="images/heroes/ironman.png" alt="Iron Man"></a><br><b>Iron Man</b><br><sub>A flight suit powered by the Reactor</sub></td><td width="33%" align="center"><a href="#war-machine"><img src="images/heroes/warmachine.png" alt="War Machine"></a><br><b>War Machine</b><br><sub>Tony Stark's tech, painted for war</sub></td></tr>
-<tr><td width="33%" align="center"><a href="#dr-doom"><img src="images/heroes/drdoommod.png" alt="Dr Doom"></a><br><b>Dr Doom</b><br><sub>Sorcerer-king in an iron mask</sub></td><td width="33%" align="center"><a href="#stormbreaker"><img src="images/heroes/thors_weapons.png" alt="Stormbreaker"></a><br><b>Stormbreaker</b><br><sub>Forged in a dying star</sub></td><td width="33%" align="center"><a href="#thor"><img src="images/heroes/thor.png" alt="Thor"></a><br><b>Thor</b><br><sub>Whosoever holds this hammer</sub></td></tr>
-<tr><td width="33%" align="center"><a href="#wolverine"><img src="images/heroes/wolverine.png" alt="Wolverine"></a><br><b>Wolverine</b><br><sub>He always heals</sub></td><td width="33%" align="center"><a href="#deadpool"><img src="images/heroes/deadpool.png" alt="Deadpool"></a><br><b>Deadpool</b><br><sub>He knows he is in a game</sub></td><td width="33%" align="center"><a href="#hulk"><img src="images/heroes/hulk.png" alt="Hulk"></a><br><b>Hulk</b><br><sub>The angrier he gets, the harder he hits</sub></td></tr>
-<tr><td width="33%" align="center"><a href="#captain-america"><img src="images/heroes/captainamerica.png" alt="Captain America"></a><br><b>Captain America</b><br><sub>The shield always comes back</sub></td><td width="33%" align="center"><a href="#doctor-strange"><img src="images/heroes/strange.png" alt="Doctor Strange"></a><br><b>Doctor Strange</b><br><sub>Master of the mystic arts</sub></td><td width="33%" align="center"><a href="#black-panther"><img src="images/heroes/panther.png" alt="Black Panther"></a><br><b>Black Panther</b><br><sub>The suit remembers every hit</sub></td></tr>
-<tr><td width="33%" align="center"><a href="#ant-man"><img src="images/heroes/antman.png" alt="Ant-Man"></a><br><b>Ant-Man</b><br><sub>Any size he likes</sub></td><td width="33%" align="center"><a href="#god-emperor-doom"><img src="images/heroes/godemperordoom.png" alt="God Emperor Doom"></a><br><b>God Emperor Doom</b><br><sub>He sits above every world</sub></td></tr>
+<tr><td width="33%" align="center"><a href="#spider-man"><img src="images/heroes/spiderman.png" alt="Spider-Man"></a><br><b>Spider-Man</b><br><sub>Bitten by a radioactive spider</sub></td><td width="33%" align="center"><a href="#spider-man-1127"><img src="images/heroes/spiderman1127.png" alt="Spider-Man 1127"></a><br><b>Spider-Man 1127</b><br><sub>The spider that bit the wrong universe</sub></td><td width="33%" align="center"><a href="#miles-morales"><img src="images/heroes/milesmorales.png" alt="Miles Morales"></a><br><b>Miles Morales</b><br><sub>Anyone can wear the mask</sub></td></tr>
+<tr><td width="33%" align="center"><a href="#iron-man"><img src="images/heroes/ironman.png" alt="Iron Man"></a><br><b>Iron Man</b><br><sub>A flight suit powered by the Reactor</sub></td><td width="33%" align="center"><a href="#war-machine"><img src="images/heroes/warmachine.png" alt="War Machine"></a><br><b>War Machine</b><br><sub>Tony Stark's tech, painted for war</sub></td><td width="33%" align="center"><a href="#dr-doom"><img src="images/heroes/drdoommod.png" alt="Dr Doom"></a><br><b>Dr Doom</b><br><sub>Sorcerer-king in an iron mask</sub></td></tr>
+<tr><td width="33%" align="center"><a href="#stormbreaker"><img src="images/heroes/thors_weapons.png" alt="Stormbreaker"></a><br><b>Stormbreaker</b><br><sub>Forged in a dying star</sub></td><td width="33%" align="center"><a href="#thor"><img src="images/heroes/thor.png" alt="Thor"></a><br><b>Thor</b><br><sub>Whosoever holds this hammer</sub></td><td width="33%" align="center"><a href="#wolverine"><img src="images/heroes/wolverine.png" alt="Wolverine"></a><br><b>Wolverine</b><br><sub>He always heals</sub></td></tr>
+<tr><td width="33%" align="center"><a href="#deadpool"><img src="images/heroes/deadpool.png" alt="Deadpool"></a><br><b>Deadpool</b><br><sub>He knows he is in a game</sub></td><td width="33%" align="center"><a href="#hulk"><img src="images/heroes/hulk.png" alt="Hulk"></a><br><b>Hulk</b><br><sub>The angrier he gets, the harder he hits</sub></td><td width="33%" align="center"><a href="#captain-america"><img src="images/heroes/captainamerica.png" alt="Captain America"></a><br><b>Captain America</b><br><sub>The shield always comes back</sub></td></tr>
+<tr><td width="33%" align="center"><a href="#doctor-strange"><img src="images/heroes/strange.png" alt="Doctor Strange"></a><br><b>Doctor Strange</b><br><sub>Master of the mystic arts</sub></td><td width="33%" align="center"><a href="#black-panther"><img src="images/heroes/panther.png" alt="Black Panther"></a><br><b>Black Panther</b><br><sub>The suit remembers every hit</sub></td><td width="33%" align="center"><a href="#ant-man"><img src="images/heroes/antman.png" alt="Ant-Man"></a><br><b>Ant-Man</b><br><sub>Any size he likes</sub></td></tr>
+<tr><td width="33%" align="center"><a href="#god-emperor-doom"><img src="images/heroes/godemperordoom.png" alt="God Emperor Doom"></a><br><b>God Emperor Doom</b><br><sub>He sits above every world</sub></td></tr>
 </table>
 
 ### Spider-Man
@@ -79,7 +80,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 > Fast, hard to catch and hardly ever on the ground. He swings, sticks to walls and ties people up in webs.
 
-**Where:** Find a laboratory in forests, plains, savannas, taigas or deserts. Upstairs, behind the iron door with the warning stripes, right click the spider in its glass case.
+**Where:** Find a laboratory in forests, plains, savannas, taigas or deserts. Upstairs, behind the iron door with the warning stripes, right click the spider in its glass case. Its bite makes you one of the Spider-Men at random: you cannot choose which.
 
 <details>
 <summary><b>🕷️ Abilities</b></summary>
@@ -105,6 +106,85 @@ Change them under Options → Controls. The ones on this page are the ones it co
 4. Press <kbd>U</kbd> to suit up.
 
 **Losing it:** Becoming another hero takes the powers away, and the spider is back in its case.
+
+</details>
+
+<p align="right"><a href="#ceezuns-heroes">⬆ back to the top</a></p>
+
+---
+
+### Spider-Man 1127
+
+<img src="images/heroes/spiderman1127.png" alt="Spider-Man 1127" width="100%">
+
+> Not the friendly one. He swings like a wrecking ball, holds his poses in the air and hits very, very hard. Every move sets up the next.
+
+**Where:** Find a laboratory in forests, plains, savannas, taigas or deserts. Upstairs, behind the iron door with the warning stripes, right click the spider in its glass case. Its bite makes you one of the Spider-Men at random: you cannot choose which.
+
+<details>
+<summary><b>🕸️ Abilities</b></summary>
+
+| Key | Ability | What it does |
+| :---: | --- | --- |
+| <kbd>U</kbd> | **Suit** | Puts the suit on, or takes it off. |
+| <kbd>R</kbd> | **Uppercut** | Swings at a target up to 32 blocks away and punches it straight up into the air. You go up after it, ready for the next move. |
+| <kbd>Right click</kbd> | **Web Swing** | Hold it with an empty hand to swing, and let go to fly on. Tap it for a web zip. He is heavier than the other Spider-Man: he falls faster, turns wider and gets thrown further. |
+| <kbd>V</kbd> | **Web Slam** | Webs a target, hauls it up over your head, spins it round and round and slams it into the ground in front of you. Hurts whoever stands where it lands. |
+| <kbd>Z</kbd> | **Drive-by Kick** | Locks on up to 44 blocks away, swings in from the side and kicks the target flying, and you keep going. |
+| <kbd>B</kbd> | **Meteor Drop** | Only in the air. Webs the ground and yanks you down fists first. The higher you were, the harder and wider it hits, and anybody in the air near you is taken down with you. |
+| Always on | **Combos** | Every different move that hits the same target within 5 seconds of the last makes the next one 25% stronger. Try Uppercut, Web Slam and Drive-by Kick, or Uppercut and then Meteor Drop. |
+| Always on | **Wall Crawling** | Swing into a wall and you stick to it. Crawl with the movement keys, jump to leap off, sneak to let go. |
+
+</details>
+
+<details>
+<summary><b>🗺️ How to get the power, step by step</b></summary>
+
+1. Look for a laboratory in forests, plains, savannas, taigas or deserts.
+2. Go upstairs, through the iron door with the warning stripes.
+3. Right click the spider in its glass case.
+4. Press <kbd>U</kbd> to suit up.
+
+**Losing it:** Becoming another hero takes the powers away, and the spider is back in its case. Its next bite is random again.
+
+</details>
+
+<p align="right"><a href="#ceezuns-heroes">⬆ back to the top</a></p>
+
+---
+
+### Miles Morales
+
+<img src="images/heroes/milesmorales.png" alt="Miles Morales" width="100%">
+
+> Quick, loose and hard to keep an eye on. Electricity runs through his hands, and when he does not want to be seen, he is not.
+
+**Where:** Find a laboratory in forests, plains, savannas, taigas or deserts. Upstairs, behind the iron door with the warning stripes, right click the spider in its glass case. Its bite makes you one of the Spider-Men at random: you cannot choose which.
+
+<details>
+<summary><b>⚡ Abilities</b></summary>
+
+| Key | Ability | What it does |
+| :---: | --- | --- |
+| <kbd>U</kbd> | **Suit** | Puts the suit on, or takes it off. |
+| <kbd>R</kbd> | **Venom Punch** | Lunges at a target up to 24 blocks away and sends it flying with an electric punch. The venom jumps on to as many as 4 others close by. |
+| <kbd>Right click</kbd> | **Web Swing** | Hold it with an empty hand to swing, and let go to fly on, twisting as you go. Tap it for a web zip. Steer with the movement keys, and jump to reel yourself in. |
+| <kbd>V</kbd> | **Venom Dash** | Turns you into a streak of electricity that goes straight through a target up to 34 blocks away and anybody in between. They are left stunned. |
+| <kbd>Z</kbd> | **Camouflage** | Nobody sees you for 8 seconds, monsters lose you and nobody can lock on to you. Your first hit ends it, stuns, and is much stronger. |
+| <kbd>B</kbd> | **Mega Venom Blast** | Floats you up while you charge, then lets it all out at once: everybody within 9 blocks is hurt, thrown back and stunned. |
+| Always on | **Wall Crawling** | Swing into a wall and you stick to it. Crawl with the movement keys, jump to leap off, sneak to let go. |
+
+</details>
+
+<details>
+<summary><b>🗺️ How to get the power, step by step</b></summary>
+
+1. Look for a laboratory in forests, plains, savannas, taigas or deserts.
+2. Go upstairs, through the iron door with the warning stripes.
+3. Right click the spider in its glass case.
+4. Press <kbd>U</kbd> to suit up.
+
+**Losing it:** Becoming another hero takes the powers away, and the spider is back in its case. Its next bite is random again.
 
 </details>
 
@@ -287,11 +367,12 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | :---: | --- | --- |
 | <kbd>U</kbd> | **Suit** | Lightning puts the suit on you, or takes it off. |
 | <kbd>Left click</kbd> | **Hammer Blows** | Left click: one down on them and one back across, with lightning on the head of the hammer. |
-| <kbd>R</kbd> | **Bring the Storm** | Slams Mjolnir into the ground and brings a thunderstorm over everything within 25 blocks for 12 seconds. Every second lightning strikes somebody in it, and as long as you stay inside you can fly: jump takes off and goes up, sneak goes down. |
+| <kbd>R</kbd> | **Bring the Storm** | Slams Mjolnir into the ground and brings a thunderstorm over everything within 25 blocks for 12 seconds. Every second lightning strikes somebody in it, and as long as you stay inside, a single jump is enough to fly. |
 | <kbd>Right click</kbd> | **Ride the Lightning** | Throws Mjolnir up to 80 blocks. Right click again while it is out, and you turn into lightning and appear where it is. Locked on to somebody, it chases them. |
 | <kbd>V</kbd> | **Home Run** | Hold the key to wind up, for up to 2 seconds, and let go to swing. A full swing sends them 30 blocks into the sky with a thunderclap. Ride the Lightning gets you up there after them. |
 | <kbd>Z</kbd> | **Bifrost** | The rainbow comes down and lifts you and everybody within 4 blocks into the sky. Look at a place up to 100 blocks away and click to crash down there. Friends land unhurt. Sneak to go back down where you were. |
 | <kbd>B</kbd> | **Thunder Cage** | Mjolnir stands in the ground, and six pillars of lightning rise around it. Whoever is inside cannot get out for 7 seconds, and the edge hurts and throws them back in. |
+| <kbd>Space ×2</kbd> | **Flight** | With Mjolnir in your hand, press jump twice to fly, and twice again to stop. Jump goes up, sneak goes down, and sprinting is faster. You keep flying while the hammer is thrown. Put it away and you come down unhurt. |
 | Always on | **Odin Force** | The same one that Stormbreaker has: kill the Warden, the Wither and the Ender Dragon with either weapon. The lightning turns gold and does three times the damage, blows do twice as much, and every power comes back twice as fast. |
 
 </details>
@@ -330,7 +411,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | <kbd>Right click</kbd> | **Claw Lunge** | With an empty hand, leaps at a target up to 18 blocks away. A kill makes it ready again at once, so hold it to go through a whole group. |
 | <kbd>V</kbd> | **Feral Senses** | For 12 seconds you see everybody through walls, and the trail of where players have walked. |
 | <kbd>Z</kbd> | **Tornado Claws** | Drills forward through everybody in the way, and through soft blocks. |
-| <kbd>B</kbd> | **Skewer** | Both sets of claws hold a target for 2 seconds, then tear out for big damage that ignores armour. |
+| <kbd>B</kbd> | **Skewer** | Both sets of claws hold a target for 2 seconds, then tear out for big damage that ignores armour. In the air, you both plunge to the ground. |
 
 </details>
 
