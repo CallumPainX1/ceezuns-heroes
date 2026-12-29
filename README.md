@@ -358,7 +358,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/thor.png" alt="Thor" width="100%">
 
-> Three rows of hearts, with the suit on or with Mjolnir in your hand, and only somebody worthy can lift that hammer. Lightning takes you wherever it lands, and the Bifrost takes everybody around you. With the Odin Force, every power does three times the damage and comes back twice as fast.
+> Three rows of hearts, with the suit on or with Mjolnir in your hand, and only somebody worthy can lift that hammer. He fights up close and in the air: every power is one press, and each leaves them right where the next one wants them. With the Odin Force, every power does three times the damage and comes back twice as fast.
 
 **Where:** First be worthy: craft a Rune of Worthiness and right click with it, or defeat 200 mobs with Stormbreaker. Then find the rune site, within about 4,500 blocks of where the world starts, and right click Mjolnir on its stone. Until you are worthy it does not move.
 
@@ -369,12 +369,14 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | :---: | --- | --- |
 | <kbd>U</kbd> | **Suit** | Lightning puts the suit on you, or takes it off. |
 | <kbd>Left click</kbd> | **Hammer Blows** | Left click: one down on them and one back across, with lightning on the head of the hammer. |
-| <kbd>R</kbd> | **Bring the Storm** | Slams Mjolnir into the ground and brings a thunderstorm over everything within 25 blocks for 12 seconds. Every second lightning strikes somebody in it, and as long as you stay inside, a single jump is enough to fly. |
-| <kbd>Right click</kbd> | **Ride the Lightning** | Throws Mjolnir up to 80 blocks. Right click again while it is out, and you turn into lightning and appear where it is. Locked on to somebody, it chases them. |
-| <kbd>V</kbd> | **Home Run** | Hold the key to wind up, for up to 2 seconds, and let go to swing. A full swing sends them 30 blocks into the sky with a thunderclap. Ride the Lightning gets you up there after them. |
-| <kbd>Z</kbd> | **Bifrost** | The rainbow comes down and lifts you and everybody within 4 blocks into the sky. Look at a place up to 100 blocks away and click to crash down there. Friends land unhurt. Sneak to go back down where you were. |
-| <kbd>B</kbd> | **Thunder Cage** | Mjolnir stands in the ground, and six pillars of lightning rise around it. Whoever is inside cannot get out for 7 seconds, and the edge hurts and throws them back in. |
-| <kbd>Space ×2</kbd> | **Flight** | With Mjolnir in your hand, press jump twice to fly, and twice again to stop. Jump goes up, sneak goes down, and sprinting is faster. You keep flying while the hammer is thrown. Put it away and you come down unhurt. |
+| <kbd>Right click</kbd> | **Hammer Hook** | Throws Mjolnir up to 40 blocks. Whoever it hits is dragged back with it and lands right in front of you. Locked on to somebody, it chases them. |
+| <kbd>V</kbd> | **Rising Thunder** | An uppercut with the hammer that carries you both about 7 blocks into the air. You stay right beside them on the way up. With nobody there it still takes you up. |
+| <kbd>Z</kbd> | **Lightning Rush** | You turn into lightning and hit them from the right, from the left and from above, in less than a second. They cannot fall while it lasts, and you end up above them. With nobody in the brackets you flash 14 blocks ahead. |
+| <kbd>B</kbd> | **Godfall** | You rise above them and drive them into the ground, hammer first. They can hardly move for 1.5 seconds, and everybody around the crater is hurt and knocked off their feet. The higher up you start, the longer the way down. |
+| <kbd>R</kbd> | **Thunderclap** | Slam your hands together. The shockwave hurts everybody up to 9 blocks in front of you and blasts them away. Good to end a combo, or to get some room. |
+| <kbd>G</kbd> | **Wrath of Thunder** | The great one: hold Mjolnir up, and the whole sky comes down on your target, wherever they are by then. Bigger and stronger for every different power that has hit them just before. It takes 45 seconds to come back. |
+| Always on | **Combos** | Hit the same target with different powers, less than 5 seconds apart, and each does 15% more for every other one before it. The lock stays on them wherever you send them, with a small bolt for every power that has hit. You can press the next key a little early, and it follows as soon as you are free. Try this: Hammer Hook, Rising Thunder, Lightning Rush, Godfall, then Wrath of Thunder. Every power works just as well by itself. |
+| <kbd>Space ×2</kbd> | **Flight** | With Mjolnir in your hand, press jump twice to fly, and twice again to stop. You fly more than three times as fast as in creative mode, and sprinting doubles that. Jump goes up, sneak goes down. You keep flying while the hammer is thrown. Put it away and you come down unhurt. |
 | Always on | **Odin Force** | The same one that Stormbreaker has: kill the Warden, the Wither and the Ender Dragon with either weapon. The lightning turns gold and does three times the damage, blows do twice as much, and every power comes back twice as fast. |
 
 </details>
