@@ -78,7 +78,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/spiderman.png" alt="Spider-Man" width="100%">
 
-> Fast, hard to catch and hardly ever on the ground. He swings, sticks to walls and ties people up in webs.
+> Agile, 24 hearts. Fast, hard to catch and hardly ever on the ground. He swings, sticks to walls and ties people up in webs.
 
 **Where:** Find a laboratory in forests, plains, savannas, taigas or deserts. Upstairs, behind the iron door with the warning stripes, right click the spider in its glass case. Its bite makes you one of the Spider-Men at random: you cannot choose which.
 
@@ -88,11 +88,11 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | Key | Ability | What it does |
 | :---: | --- | --- |
 | <kbd>U</kbd> | **Suit** | Puts the suit on, or takes it off. |
-| <kbd>R</kbd> | **Latch Leap** | Webs a target up to 40 blocks away and flies at it feet first. Hits whoever stands next to it as well. |
+| <kbd>R</kbd> | **Latch Leap** | Webs a target up to 30 blocks away and flies at it feet first. Hits whoever stands next to it as well. 2 hearts. |
 | <kbd>Right click</kbd> | **Web Swing** | Hold it with an empty hand to swing, and let go to fly on. Tap it for a web zip: a web from each hand yanks you forward, and you keep the speed. Steer with the movement keys, and jump to reel yourself in. Hang still for a few seconds and you turn upside down; you can sway gently like that, and a fast swing or letting go flips you upright. |
-| <kbd>V</kbd> | **Web Pull** | Yanks a target, or dropped items, to you. |
-| <kbd>Z</kbd> | **Web Up** | Sticks a target to the ground for 4 seconds. Whoever is flying falls out of the sky. |
-| <kbd>B</kbd> | **Spider Sense** | For 6 seconds everything near you slows right down, threats glow red and nothing hits you. |
+| <kbd>V</kbd> | **Web Pull** | Yanks a target, or dropped items, to you. 2 hearts. |
+| <kbd>Z</kbd> | **Web Up** | Sticks a target to the ground for 4 seconds, and a player for 1. Whoever is flying falls out of the sky. |
+| <kbd>B</kbd> | **Spider Sense** | For 2 seconds everything near you slows right down, and threats glow red. Creatures cannot hit you; other players still can. |
 | Always on | **Wall Crawling** | Swing into a wall and you stick to it. Crawl with the movement keys, jump to leap off, sneak to let go. |
 
 </details>
@@ -117,7 +117,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/spiderman1127.png" alt="Spider-Man 1127" width="100%">
 
-> Not the friendly one. He swings like a wrecking ball, holds his poses in the air and hits very, very hard. Every move sets up the next.
+> Agile, 24 hearts. Not the friendly one. He swings like a wrecking ball, holds his poses in the air and hits very, very hard. Every move sets up the next.
 
 **Where:** Find a laboratory in forests, plains, savannas, taigas or deserts. Upstairs, behind the iron door with the warning stripes, right click the spider in its glass case. Its bite makes you one of the Spider-Men at random: you cannot choose which.
 
@@ -127,11 +127,11 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | Key | Ability | What it does |
 | :---: | --- | --- |
 | <kbd>U</kbd> | **Suit** | Puts the suit on, or takes it off. |
-| <kbd>R</kbd> | **Uppercut** | Swings at a target up to 32 blocks away and punches it straight up into the air. You go up after it, ready for the next move. |
+| <kbd>R</kbd> | **Uppercut** | Swings at a target up to 30 blocks away and punches it straight up into the air. You go up after it, ready for the next move. 2 hearts at most. |
 | <kbd>Right click</kbd> | **Web Swing** | Hold it with an empty hand to swing, and let go to fly on. Tap it for a web zip. He is heavier than the other Spider-Man: he falls faster, turns wider and gets thrown further. |
-| <kbd>V</kbd> | **Web Slam** | Webs a target, hauls it up over your head, spins it round and round and slams it into the ground in front of you. Hurts whoever stands where it lands. |
-| <kbd>Z</kbd> | **Drive-by Kick** | Locks on up to 44 blocks away, swings in from the side and kicks the target flying, and you keep going. |
-| <kbd>B</kbd> | **Meteor Drop** | Only in the air. Webs the ground and yanks you down fists first. The higher you were, the harder and wider it hits, and anybody in the air near you is taken down with you. |
+| <kbd>V</kbd> | **Web Slam** | Webs a target, hauls it up over your head, spins it round and round and slams it into the ground in front of you. Hurts whoever stands where it lands. 2 hearts at most. |
+| <kbd>Z</kbd> | **Drive-by Kick** | Locks on up to 30 blocks away, swings in from the side and kicks the target flying, and you keep going. 3 hearts at most. |
+| <kbd>B</kbd> | **Meteor Drop** | Only in the air. Webs the ground and yanks you down fists first. The higher you were, the harder and wider it hits, and anybody in the air near you is taken down with you. 3 hearts at most. |
 | Always on | **Combos** | Every different move that hits the same target within 5 seconds of the last makes the next one 25% stronger. Try Uppercut, Web Slam and Drive-by Kick, or Uppercut and then Meteor Drop. |
 | Always on | **Wall Crawling** | Swing into a wall and you stick to it. Crawl with the movement keys, jump to leap off, sneak to let go. |
 
@@ -157,7 +157,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/milesmorales.png" alt="Miles Morales" width="100%">
 
-> A fast street fighter who stays right in your face. Red and pink electricity runs through his fists and his feet, and every blow leads into the next one.
+> Agile, 24 hearts. A fast street fighter who stays right in your face. Red and pink electricity runs through his fists and his feet, and every blow leads into the next one.
 
 **Where:** Find a laboratory in forests, plains, savannas, taigas or deserts. Upstairs, behind the iron door with the warning stripes, right click the spider in its glass case. Its bite makes you one of the Spider-Men at random: you cannot choose which.
 
@@ -167,13 +167,13 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | Key | Ability | What it does |
 | :---: | --- | --- |
 | <kbd>U</kbd> | **Suit** | Puts the suit on, or takes it off. |
-| <kbd>Left click</kbd> | **Venom Fists** | With an empty hand, four clicks are four different blows: a jab, a cross, a spinning kick, and an electric palm that knocks them back, for 2.4 hearts together. You step in on your own from 5 blocks away. Wait more than a second and it starts over with the jab. |
+| <kbd>Left click</kbd> | **Venom Fists** | With an empty hand, four clicks are four different blows: a jab, a cross, a spinning kick, and an electric palm that knocks them back. You step in on your own from 5 blocks away. Wait more than a second and it starts over with the jab. |
 | <kbd>Right click</kbd> | **Web Swing** | Hold it with an empty hand to swing, and let go to fly on, twisting as you go. Tap it for a web zip. Steer with the movement keys, and jump to reel yourself in. |
-| <kbd>R</kbd> | **Flurry** | Dashes to a target up to 16 blocks away and hits it six times, faster than anybody can block. It does 1.5 hearts, and the last one leaves them staggering for over a second. |
-| <kbd>V</kbd> | **Web Dropkick** | Webs the chest of a target up to 28 blocks away and pulls you in feet first for 1.5 hearts. If it sends them into a wall, they are stunned for 2 seconds. This is how you start a fight. |
-| <kbd>Z</kbd> | **Counter** | You raise your guard for a second. If somebody hits you in that time, it does nothing to you: you slip behind them and drive an elbow into them for 2 hearts, and they are stunned for 2 seconds. If nothing comes, you can try again after 4 seconds. Hitting somebody yourself lowers your guard. |
-| <kbd>G</kbd> | **Leg Sweep** | Spins low over the ground and takes the legs from everybody around you, for 1 heart. They lie on the floor for 2.5 seconds, and the next blow that hits them there does 50% more. From up to 12 blocks away you slide in to your target first. |
-| <kbd>B</kbd> | **Venom Punch** | Teleports you right to a target up to 30 blocks away, so it cannot miss, and puts everything into one electric punch. It does 2 hearts, or 3 if they are on the floor, and sends them flying. |
+| <kbd>R</kbd> | **Flurry** | Dashes to a target up to 16 blocks away and hits it six times, faster than anybody can block. It does 2 hearts, and the last one leaves them staggering for over a second. |
+| <kbd>V</kbd> | **Web Dropkick** | Webs the chest of a target up to 28 blocks away and pulls you in feet first for 2 hearts. If it sends them into a wall, they are stunned for a moment. This is how you start a fight. |
+| <kbd>Z</kbd> | **Counter** | You raise your guard for a second. If somebody hits you in that time, it does nothing to you: you slip behind them and drive an elbow into them for 1 heart, and they are stunned for a moment. If nothing comes, you can try again after 20 seconds. Hitting somebody yourself lowers your guard. |
+| <kbd>G</kbd> | **Leg Sweep** | Spins low over the ground and takes the legs from everybody around you, for 1 heart. They lie on the floor for a moment, and the next blow that hits them there does 50% more. From up to 12 blocks away you slide in to your target first. |
+| <kbd>B</kbd> | **Venom Punch** | Teleports you right to a target up to 20 blocks away, so it cannot miss, and puts everything into one electric punch. It does 2 hearts, or 3 if they are on the floor, and sends them flying. |
 | Always on | **Full Combo** | Web Dropkick to get to them, then left clicks. Flurry while they are close, and as they stagger, Leg Sweep to put them on the floor. Finish with the Venom Punch, which hits half as hard again down there. Press the next key a moment early and it follows as soon as it can. If they hit back, Counter. |
 | Always on | **Wall Crawling** | Swing into a wall and you stick to it. Crawl with the movement keys, jump to leap off, sneak to let go. |
 
@@ -199,7 +199,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/insomniacspiderman.png" alt="Insomniac Spider-Man" width="100%">
 
-> He takes one of them up into the air and does not let them down until he is done, and four metal arms on his back take care of the rest. Made for fighting a whole crowd at once.
+> Agile, 24 hearts. He takes one of them up into the air and does not let them down until he is done, and four metal arms on his back take care of the rest. Made for fighting a whole crowd at once.
 
 **Where:** Find a laboratory in forests, plains, savannas, taigas or deserts. Upstairs, behind the iron door with the warning stripes, right click the spider in its glass case. Its bite makes you one of the Spider-Men at random: you cannot choose which.
 
@@ -209,13 +209,13 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | Key | Ability | What it does |
 | :---: | --- | --- |
 | <kbd>U</kbd> | **Suit** | Puts the suit on, or takes it off. |
-| <kbd>Left click</kbd> | **Air Combo** | With an empty hand, keep clicking: two punches for 2 hearts each, then an uppercut for 3 that takes you both up into the air. Up there you hit them four more times for 2 hearts each, and the last one smashes them into the ground for 5. As long as you go on hitting, neither of you comes down. If they are in the air already, you start with the air hits. |
+| <kbd>Left click</kbd> | **Air Combo** | With an empty hand, keep clicking: two punches, then an uppercut that takes you both up into the air. Up there you hit them four more times, and the last one smashes them into the ground. As long as you go on hitting, neither of you comes down. |
 | <kbd>Right click</kbd> | **Web Swing** | Hold it with an empty hand to swing, and let go to fly on. You are faster than the other Spider-Men, you flip off your webs, and you dive head first on the way down. Tap it for a web zip. Steer with the movement keys, and jump to reel yourself in. |
-| <kbd>R</kbd> | **Web Strike** | Zips to a target up to 28 blocks away, kicks it for 6 hearts and flips off again, leaving both of you in the air for the Air Combo. It is ready again at once for anybody you have not struck in the last 6 seconds, so you can bounce from one to the next. |
-| <kbd>V</kbd> | **Spider-Rush** | The metal arms carry you forward for up to 20 blocks, straight through everybody in the way, for 8 hearts each. Locked on to somebody, you follow them. Small walls do not stop you. |
-| <kbd>Z</kbd> | **Spider-Whiplash** | The arms grab as many as 6 people within 7 blocks, throw them up over your head and slam them into the ground, for 9 hearts each. It works in the air too, and is a good way to bring somebody down. |
-| <kbd>G</kbd> | **Spider-Shock** | The arms shoot out at your target and as many as 3 others in front of you, up to 16 blocks away, and electrocute them: 6 hearts each, and stunned for 2 seconds (players for less than one). Then they are pulled closer. |
-| <kbd>B</kbd> | **Spider-Barrage** | You slide in from up to 12 blocks away, and all four arms go wild on everybody in front of you: eight blows, together 6 hearts each, and the last one sends them flying. |
+| <kbd>R</kbd> | **Web Strike** | Zips to a target up to 28 blocks away, kicks it for 2 hearts and flips off again, leaving both of you in the air for the Air Combo. Every 6 seconds. |
+| <kbd>V</kbd> | **Spider-Rush** | The metal arms carry you forward for up to 20 blocks, straight through everybody in the way, for 2 hearts each. Locked on to somebody, you follow them. Small walls do not stop you. |
+| <kbd>Z</kbd> | **Spider-Whiplash** | The arms grab as many as 6 people within 7 blocks, throw them up over your head and slam them into the ground, for 2 hearts each. It works in the air too, and is a good way to bring somebody down. |
+| <kbd>G</kbd> | **Spider-Shock** | The arms shoot out at your target and as many as 3 others in front of you, up to 16 blocks away, and electrocute them: 1 heart each, and stunned for 2 seconds (players for less than one). Then they are pulled closer. |
+| <kbd>B</kbd> | **Spider-Barrage** | You slide in from up to 12 blocks away, and all four arms go wild on everybody in front of you: eight blows, together 3 hearts each, and the last one sends them flying. |
 | Always on | **Full Combo** | Web Strike to get to them, then left clicks to beat them up in the air, and Spider-Whiplash to slam them down. Against many: Spider-Shock to stun them and pull them together, Spider-Rush through all of them, and Spider-Barrage to finish. Press the next key a moment early and it follows as soon as it can. |
 | Always on | **Wall Crawling** | Swing into a wall and you stick to it. Crawl with the movement keys, jump to leap off, sneak to let go. |
 
@@ -241,7 +241,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/ironman.png" alt="Iron Man" width="100%">
 
-> The only suit that shows you the world through its helmet. It flies, and it hits hard from far away.
+> Blaster, 26 hearts. The only suit that shows you the world through its helmet. It flies, and it hits hard from far away.
 
 **Where:** Find the crashed escape pod, 1,000 to 4,000 blocks from where the world starts. Look for the smoke and the red beacon, then right click the suit.
 
@@ -250,12 +250,12 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 | Key | Ability | What it does |
 | :---: | --- | --- |
-| <kbd>U</kbd> | **Suit** | Builds the suit around you, or takes it off. You need the Reactor on you. It gives you three rows of hearts, takes the edge off every hero's powers, and repairs you all the time: four times as fast once nothing has hurt you for 4 seconds. |
-| <kbd>R</kbd> | **Wrist Rocket** | A rocket off the wrist that chases whoever is in the brackets. |
+| <kbd>U</kbd> | **Suit** | Builds the suit around you, or takes it off. You need the Reactor on you. It repairs you once nothing has hurt you for 8 seconds. |
+| <kbd>R</kbd> | **Wrist Rocket** | A rocket off the wrist that chases whoever is in the brackets. 4 hearts. |
 | <kbd>Right click</kbd> | **Repulsor** | Blasts from the palms with an empty hand. There is no cooldown, so keep clicking, but aim well: they only bend a little towards whoever is close to your crosshair. A single blast is light and does not slow anybody down. Keep the button down for a second longer and let go to fire both at once. |
-| <kbd>V</kbd> | **Laser** | One press fires a huge red laser for a second. It stays on whoever is in the brackets, wherever they run, and burns through everybody else in the way. Aimed at nobody, it cuts plants, leaves, glass, ice and wood. |
-| <kbd>Z</kbd> | **Catch and Slam** | Fly flat out at whoever is in the brackets, grab them and carry them where you look. Fly them into a wall or the ground, or press it again to dive. You only have them for 3 seconds: after that the suit takes you both down. |
-| <kbd>B</kbd> | **HUD Overload** | Hack whoever is in the brackets. For 10 seconds about half of their attacks go wrong, and they never know which. Does nothing to Doctor Doom, God Emperor Doom or whoever holds the Stormbreaker or an Infinity Stone: there is nothing in them to hack. |
+| <kbd>V</kbd> | **Laser** | One press fires a huge red laser for a second. It stays on whoever is in the brackets, wherever they run, and burns through everybody else in the way. Aimed at nobody, it cuts plants, leaves, glass, ice and wood. 4 hearts. |
+| <kbd>Z</kbd> | **Catch and Slam** | Fly flat out at whoever is in the brackets, grab them and carry them where you look. Fly them into a wall or the ground, or press it again to dive. You only have them for 2 seconds: after that the suit takes you both down. 2 hearts. |
+| <kbd>B</kbd> | **HUD Overload** | Hack whoever is in the brackets. For 4 seconds about half of their attacks go wrong, and they never know which. Does nothing to Doctor Doom, God Emperor Doom or whoever holds the Stormbreaker or an Infinity Stone: there is nothing in them to hack. |
 | <kbd>Space ×2</kbd> | **Flight** | Press jump twice to fly. Look where you want to go, sprint to boost, sneak to brake and hover. |
 | <kbd>Y</kbd> | **Scanner** | Searches for buildings and biomes, and puts waypoints on your helmet display. Its Music button opens the suit's own speakers: paste a YouTube link and everyone within 48 blocks hears it, no AirPods needed. Its Options button has a switch for night vision and one for every part of the display. |
 
@@ -280,7 +280,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/warmachine.png" alt="War Machine" width="100%">
 
-> The heavy one. He flies like Iron Man, all in red, but carries far more: a gun on his shoulder, missiles, a sonic cannon and an airstrike. His helmet finds ores, blocks and people.
+> Blaster, 26 hearts. The heavy one. He flies like Iron Man, all in red, but carries far more: a gun on his shoulder, missiles, a sonic cannon and an airstrike. His helmet finds ores, blocks and people.
 
 **Where:** Find the Playboy Mansion, 1,000 to 4,000 blocks from where the world starts. Two beams of light swing over it, red and white, so look for them at a distance. The suit stands behind glass in the showroom beside the drive: right click it.
 
@@ -289,12 +289,12 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 | Key | Ability | What it does |
 | :---: | --- | --- |
-| <kbd>U</kbd> | **Suit** | Builds the suit around you, or takes it off. You need the Reactor on you. It gives you three rows of hearts, takes the edge off every hero's powers, and repairs you all the time: four times as fast once nothing has hurt you for 4 seconds. |
-| <kbd>R</kbd> | **Missile Barrage** | Pods rise behind your shoulders and mark up to six people near your crosshair. Twelve missiles pour out, shared between them, and chase them down. |
+| <kbd>U</kbd> | **Suit** | Builds the suit around you, or takes it off. You need the Reactor on you. It repairs you once nothing has hurt you for 8 seconds. |
+| <kbd>R</kbd> | **Missile Barrage** | Pods rise behind your shoulders and mark up to six people near your crosshair. Twelve missiles pour out, shared between them, and chase them down. 3 hearts for all of them. |
 | <kbd>Right click</kbd> | **Shoulder Minigun** | Hold right click with anything in your hand and the gun on your shoulder swings out and sprays whoever is in the brackets, following them on its own. You can run, fly and use every other weapon while it fires. Each hit is light and pushes nobody. After 6 seconds it is too hot and needs 4 to cool: the bar under your sight shows how hot it is. |
-| <kbd>V</kbd> | **Bunker Buster** | One huge rocket from the tube on your left shoulder. It drills into whatever it hits, or into whoever it hits and goes with them, and a second later it explodes. Blocks are not damaged. |
-| <kbd>Z</kbd> | **Sonic Cannon** | Both gauntlets open and send out a shockwave. It hurts everybody in front of you within 18 blocks, throws them back and slows them for 4 seconds. |
-| <kbd>B</kbd> | **Airstrike** | Point at a spot up to 80 blocks away, or at whoever is in the brackets. A second later nine missiles come down in a line across it. The mark follows a locked target, and a few of the missiles go after them. |
+| <kbd>V</kbd> | **Bunker Buster** | One huge rocket from the tube on your left shoulder. It drills into whatever it hits, or into whoever it hits and goes with them, and a second later it explodes. Blocks are not damaged. 4 hearts. |
+| <kbd>Z</kbd> | **Sonic Cannon** | Both gauntlets open and send out a shockwave. It hurts everybody in front of you within 18 blocks, throws them back and slows them for 2 seconds. 1 heart. |
+| <kbd>B</kbd> | **Airstrike** | Point at a spot up to 40 blocks away, or at whoever is in the brackets. A second later nine missiles come down in a line across it. The mark follows a locked target, and a few of the missiles go after them. 3 hearts. |
 | <kbd>G</kbd> | **Repulsor** | Blasts from the palms with an empty hand. There is no cooldown, so keep tapping, but aim well: they only bend a little towards whoever is close to your crosshair. A single blast is light and does not slow anybody down. Keep the key down for a second longer and let go to fire both at once. |
 | <kbd>Space ×2</kbd> | **Flight** | Press jump twice to fly. Look where you want to go, sprint to boost, sneak to brake and hover. |
 | <kbd>Y</kbd> | **Scanner** | Opens his own menu. Ores: switch on the ones you want and they light up through walls within 20 blocks. Players: click anybody and a live ping follows them on your display, with their distance and direction. Block ESP: search for any block and see it through walls. The Music button opens the suit's own speakers. The Options button has a switch for night vision and one for every part of the display. |
@@ -323,7 +323,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/drdoommod.png" alt="Dr Doom" width="100%">
 
-> Magic and armour together. He appears in front of people, drains them and heals himself with it.
+> Blaster, 26 hearts. Magic and armour together. He appears in front of people, drains them and heals himself with it.
 
 **Where:** Find the Doom Mask in a chest of an ancient city. It is rare: about 3 in 100 of the main chests have one. Wear it to become Doom.
 
@@ -333,11 +333,11 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | Key | Ability | What it does |
 | :---: | --- | --- |
 | <kbd>H</kbd> | **Transform** | Becomes Doom, or powers him down. |
-| <kbd>R</kbd> | **Heavy Punch** | Teleports you to whoever you look at, up to 24 blocks away, and hits straight through a shield. |
-| <kbd>Right click</kbd> | **Beam** | Hold it with an empty hand to charge a beam that keeps on hurting. A quick tap does nothing. |
-| <kbd>V</kbd> | **Seekers** | Four fast, invisible bolts chase one target and explode on it. They never break blocks. |
-| <kbd>Z</kbd> | **Health Steal** | Drains whoever you look at for 5 seconds and gives their health to you. Press again to let go. |
-| <kbd>B</kbd> | **Health Refresh** | Two rows of hearts at once. Whatever does not fit turns into golden hearts. |
+| <kbd>R</kbd> | **Heavy Punch** | Teleports you to whoever you look at, up to 20 blocks away. 1 heart. |
+| <kbd>Right click</kbd> | **Beam** | Hold it with an empty hand to charge a beam that keeps on hurting. A quick tap does nothing. 3 hearts for all of it. |
+| <kbd>V</kbd> | **Seekers** | Four fast, invisible bolts chase one target and explode on it. They never break blocks. 4 hearts together. |
+| <kbd>Z</kbd> | **Health Steal** | Drains whoever you look at for 5 seconds and gives their health to you. Press again to let go. 2 hearts, and you get 1. |
+| <kbd>B</kbd> | **Health Refresh** | Four golden hearts at once. |
 | <kbd>Left Alt</kbd> | **Thrusters** | Tap for a burst into the air, and keep holding to hover. The bursts recharge. |
 
 </details>
@@ -363,7 +363,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/thors_weapons.png" alt="Stormbreaker" width="100%">
 
-> There is one Stormbreaker in the world, and anybody can pick it up. It is a weapon and not a suit, and while you hold it you have two rows of hearts.
+> All-rounder, 30 hearts. There is one Stormbreaker in the world, and anybody can pick it up. It is a weapon and not a suit. Its powers do nothing while you have a suit on: one hero at a time.
 
 **Where:** Find the storm altar, within about 5,000 blocks of where the world starts. Right click the axe to start pulling it out.
 
@@ -373,12 +373,12 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | Key | Ability | What it does |
 | :---: | --- | --- |
 | <kbd>Left click</kbd> | **Axe Swings** | Three different swings in a row. The third is a two-handed smash that shocks up to three enemies. |
-| <kbd>R</kbd> | **Lightning Strike** | Raise the axe and call a bolt down on whatever you look at. |
-| <kbd>Right click</kbd> | **Lightning Beam** | Hold it for lightning straight out of the axe, which jumps on to two more enemies. |
-| <kbd>V</kbd> | **Throw and Recall** | Throws the axe through up to four enemies. Locked on to somebody, it chases them. Press again while it is flying to call it back. |
+| <kbd>R</kbd> | **Lightning Strike** | Raise the axe and call a bolt down on whatever you look at. 2 hearts. |
+| <kbd>Right click</kbd> | **Lightning Beam** | Hold it for lightning straight out of the axe, which jumps on to two more enemies. 2 hearts. |
+| <kbd>V</kbd> | **Throw and Recall** | Throws the axe through up to four enemies. Locked on to somebody, it chases them. Press again while it is flying to call it back. 2 hearts. |
 | <kbd>Z</kbd> | **Flight** | The axe pulls you through the air. Look to steer, sprint to go faster, sneak to hover. |
-| <kbd>B</kbd> | **Ground Slam** | Lifts you up and shows where you will land. Attack to dive, or sneak to cancel. |
-| Always on | **Odin Force** | Kill the Warden, the Wither and the Ender Dragon with Stormbreaker or Mjolnir: both count towards the same Odin Force. The lightning turns gold and does three times the damage, swings do twice as much, and every ability comes back twice as fast. |
+| <kbd>B</kbd> | **Ground Slam** | Lifts you up and shows where you will land. Attack to dive, or sneak to cancel. 3 hearts. |
+| Always on | **Odin Force** | Kill the Warden, the Wither and the Ender Dragon with Stormbreaker or Mjolnir: both count towards the same Odin Force. The lightning turns gold and does three times the damage, swings do twice as much, and every ability comes back twice as fast. In a fight with other players it gives you no advantage; against everything else it is as strong as ever. |
 
 </details>
 
@@ -389,7 +389,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 2. Right click Stormbreaker to start pulling it out of the altar.
 3. Carry it. There is only one, and if you drop it or die, anybody can pick it up.
 
-**Losing it:** Stormbreaker goes with any hero. If you drop it or die, it lies where it fell and the next person can take it.
+**Losing it:** If you drop it or die, it lies where it fell and the next person can take it.
 
 </details>
 
@@ -401,7 +401,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/thor.png" alt="Thor" width="100%">
 
-> Three rows of hearts, with the suit on or with Mjolnir in your hand, and only somebody worthy can lift that hammer. He fights up close and in the air: every power is one press, and each leaves them right where the next one wants them. With the Odin Force, every power does three times the damage and comes back twice as fast.
+> All-rounder, 30 hearts. Only somebody worthy can lift that hammer. He fights up close and in the air: every power is one press, and each leaves them right where the next one wants them. With the Odin Force, every power does three times the damage and comes back twice as fast.
 
 **Where:** First be worthy: craft a Rune of Worthiness and right click with it, or defeat 200 mobs with Stormbreaker. Then find the rune site, within about 4,500 blocks of where the world starts, and right click Mjolnir on its stone. Until you are worthy it does not move.
 
@@ -412,15 +412,15 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | :---: | --- | --- |
 | <kbd>U</kbd> | **Suit** | Lightning puts the suit on you, or takes it off. |
 | <kbd>Left click</kbd> | **Hammer Blows** | Left click: one down on them and one back across, with lightning on the head of the hammer. |
-| <kbd>Right click</kbd> | **Hammer Hook** | Throws Mjolnir up to 40 blocks. Whoever it hits is dragged back with it and lands right in front of you. Locked on to somebody, it chases them. |
-| <kbd>V</kbd> | **Rising Thunder** | An uppercut with the hammer that carries you both about 7 blocks into the air. You stay right beside them on the way up. With nobody there it still takes you up. |
-| <kbd>Z</kbd> | **Lightning Rush** | You turn into lightning and hit them from the right, from the left and from above, in less than a second. They cannot fall while it lasts, and you end up above them. With nobody in the brackets you flash 14 blocks ahead. |
-| <kbd>B</kbd> | **Godfall** | You rise above them and drive them into the ground, hammer first. They can hardly move for 1.5 seconds, and everybody around the crater is hurt and knocked off their feet. The higher up you start, the longer the way down. |
-| <kbd>R</kbd> | **Thunderclap** | Slam your hands together. The shockwave hurts everybody up to 9 blocks in front of you and blasts them away. Good to end a combo, or to get some room. |
-| <kbd>G</kbd> | **Wrath of Thunder** | The great one: hold Mjolnir up, and the whole sky comes down on your target, wherever they are by then. Bigger and stronger for every different power that has hit them just before. It takes 45 seconds to come back. |
+| <kbd>Right click</kbd> | **Hammer Hook** | Throws Mjolnir up to 30 blocks. Whoever it hits is dragged back with it and lands right in front of you. Locked on to somebody, it chases them. 1 heart. |
+| <kbd>V</kbd> | **Rising Thunder** | An uppercut with the hammer that carries you both about 7 blocks into the air. You stay right beside them on the way up. With nobody there it still takes you up. 2 hearts. |
+| <kbd>Z</kbd> | **Lightning Rush** | You turn into lightning and hit them from the right, from the left and from above, in less than a second. They cannot fall while it lasts, and you end up above them. With nobody in the brackets you flash 14 blocks ahead. 2 hearts. |
+| <kbd>B</kbd> | **Godfall** | You rise above them and drive them into the ground, hammer first. They can hardly move for 1.5 seconds, and everybody around the crater is hurt and knocked off their feet. The higher up you start, the longer the way down. 3 hearts. |
+| <kbd>R</kbd> | **Thunderclap** | Slam your hands together. The shockwave hurts everybody up to 9 blocks in front of you and blasts them away. Good to end a combo, or to get some room. 1 heart. |
+| <kbd>G</kbd> | **Wrath of Thunder** | The great one: hold Mjolnir up, and the whole sky comes down on your target, wherever they are by then. Bigger and stronger for every different power that has hit them just before. It takes 60 seconds to come back. 3 hearts. |
 | Always on | **Combos** | Hit the same target with different powers, less than 5 seconds apart, and each does 15% more for every other one before it. The lock stays on them wherever you send them, with a small bolt for every power that has hit. You can press the next key a little early, and it follows as soon as you are free. Try this: Hammer Hook, Rising Thunder, Lightning Rush, Godfall, then Wrath of Thunder. Every power works just as well by itself. |
 | <kbd>Space ×2</kbd> | **Flight** | With Mjolnir in your hand, press jump twice to fly, and twice again to stop. You fly more than three times as fast as in creative mode, and sprinting doubles that. Jump goes up, sneak goes down. You keep flying while the hammer is thrown. Put it away and you come down unhurt. |
-| Always on | **Odin Force** | The same one that Stormbreaker has: kill the Warden, the Wither and the Ender Dragon with either weapon. The lightning turns gold and does three times the damage, blows do twice as much, and every power comes back twice as fast. |
+| Always on | **Odin Force** | The same one that Stormbreaker has: kill the Warden, the Wither and the Ender Dragon with either weapon. The lightning turns gold and does three times the damage, blows do twice as much, and every power comes back twice as fast. In a fight with other players it gives you no advantage; against everything else it is as strong as ever. |
 
 </details>
 
@@ -443,7 +443,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/wolverine.png" alt="Wolverine" width="100%">
 
-> Up close there is nobody worse to meet. He heals by himself, with or without the suit, and survives a killing blow once a minute.
+> Regenerator, 22 hearts. Up close there is nobody worse to meet. He heals by himself, with or without the suit, and survives a killing blow once a minute.
 
 **Where:** Find the abandoned facility in the snow. Take the stairs down to the Weapon X tank and get in.
 
@@ -454,11 +454,11 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | :---: | --- | --- |
 | <kbd>U</kbd> | **Suit** | Puts the suit on, or takes it off. |
 | <kbd>X</kbd> | **Claws** | Claws out or in, with or without the suit. |
-| <kbd>R</kbd> | **Berserker Rage** | For 10 seconds you attack twice as fast, move faster and heal with every hit. The lower your health, the harder you hit. |
-| <kbd>Right click</kbd> | **Claw Lunge** | With an empty hand, leaps at a target up to 18 blocks away. A kill makes it ready again at once, so hold it to go through a whole group. |
+| <kbd>R</kbd> | **Berserker Rage** | For 10 seconds you attack twice as fast, move faster and heal with every hit. It does not hurt other players more. |
+| <kbd>Right click</kbd> | **Claw Lunge** | With an empty hand, leaps at a target up to 18 blocks away. A kill makes it ready again at once, so hold it to go through a whole group. 2 hearts. |
 | <kbd>V</kbd> | **Feral Senses** | For 12 seconds you see everybody through walls, and the trail of where players have walked. |
-| <kbd>Z</kbd> | **Tornado Claws** | Drills forward through everybody in the way, and through soft blocks. |
-| <kbd>B</kbd> | **Skewer** | Both sets of claws hold a target for 2 seconds, then tear out for big damage that ignores armour. In the air, you both plunge to the ground. |
+| <kbd>Z</kbd> | **Tornado Claws** | Drills forward through everybody in the way, and through soft blocks. 2 hearts. |
+| <kbd>B</kbd> | **Skewer** | Both sets of claws hold a target for a second and a half, then tear out for 2 hearts. In the air, you both plunge to the ground. |
 
 </details>
 
@@ -482,7 +482,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/deadpool.png" alt="Deadpool" width="100%">
 
-> Katanas, pistols and no respect for your screen. A killing blow only makes him cross out "You Died", once a minute.
+> Regenerator, 22 hearts. Katanas, pistols and no respect for your screen. A killing blow only makes him cross out "You Died", once a minute.
 
 **Where:** Find the apartment building with the neon taco, in plains, meadows, savannas, forests or deserts. His flat is at the top of the stairs. Right click the suit on its rack.
 
@@ -493,11 +493,11 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | :---: | --- | --- |
 | <kbd>U</kbd> | **Suit** | Puts the suit on, or takes it off. |
 | <kbd>Left click</kbd> | **Katanas** | Left click with an empty hand to cut with both katanas. |
-| <kbd>R</kbd> | **Maximum Effort** | For 8 seconds you dodge every attack and every hit is a critical one. Falling, fire and drowning still hurt. |
+| <kbd>R</kbd> | **Maximum Effort** | For 4 seconds you dodge every attack, up to 6 hearts from other players, and every hit is a critical one. Falling, fire and drowning still hurt. |
 | <kbd>Right click</kbd> | **Bang Bang** | With an empty hand: two pistols and 12 shots, then a reload. Hold it to keep shooting. |
-| <kbd>V</kbd> | **Katana Throw** | Throws both katanas. Press again to zip to the first one thrown, and once more for the second. |
-| <kbd>Z</kbd> | **Arm Off** | Cuts off his own arm, which goes and holds on to somebody's face. A new one grows back. |
-| <kbd>B</kbd> | **Comic Panel** | Everything around you stops for 4 seconds. Your hits are counted, and all land at once when it ends. |
+| <kbd>V</kbd> | **Katana Throw** | Throws both katanas. Press again to zip to the first one thrown, and once more for the second. 3 hearts for both. |
+| <kbd>Z</kbd> | **Arm Off** | Cuts off his own arm, which goes and holds on to somebody's face. A new one grows back. 1 heart. |
+| <kbd>B</kbd> | **Comic Panel** | Everything around you stops for 2 seconds. Your hits are counted, and all land at once when it ends. 4 hearts at most. |
 
 </details>
 
@@ -521,7 +521,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/hulk.png" alt="Hulk" width="100%">
 
-> Six rows of hearts. One and a half times your size, and super fast when he sprints. Fighting and being hurt fill his rage. When it runs out he is Banner again, and worn out for a while.
+> Tank, 40 hearts. One and a half times your size, and super fast when he sprints. Fighting and being hurt fill his rage. When it runs out he is Banner again, and worn out for a while.
 
 **Where:** Find the Gamma Lab, half buried in plains, deserts, forests or snow. Go in at the front and pull the lever at the reactor.
 
@@ -531,12 +531,12 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | Key | Ability | What it does |
 | :---: | --- | --- |
 | <kbd>U</kbd> | **Banner and Back** | Turns back into Banner, or into the Hulk again. |
-| <kbd>Left click</kbd> | **Punches** | Left click. Nobody's bare hands hit harder, and the angrier he is the harder they hit. Every third punch is with both fists, and hurts everybody around as well. |
-| <kbd>R</kbd> | **Hulk Out, Worldbreaker** | As Banner: turns you into the Hulk. As a very angry Hulk: both fists into the ground. |
-| <kbd>Right click</kbd> | **Thunderclap** | With an empty hand: throws mobs back and turns arrows round. |
-| <kbd>V</kbd> | **Gamma Leap** | Leaps at whoever has the brackets, up to 48 blocks away, and slams them into the ground. Out of the sky as well, if they are flying. With nobody there he goes just as far, the way you look. |
-| <kbd>Z</kbd> | **Puny God** | Takes somebody by the leg and beats the ground with them. |
-| <kbd>B</kbd> | **Rip and Throw** | Tears a piece out of the ground and throws it. The world itself stays whole. |
+| <kbd>Left click</kbd> | **Punches** | Left click. Slow and heavy: every third punch is with both fists, and hits everybody around as well. Hulk is a wall: he takes far more than anybody else, and hits other players softer. |
+| <kbd>R</kbd> | **Hulk Out, Worldbreaker** | As Banner: turns you into the Hulk. As a very angry Hulk: both fists into the ground. 4 hearts. |
+| <kbd>Right click</kbd> | **Thunderclap** | With an empty hand: throws mobs back and turns arrows round. 1 heart. |
+| <kbd>V</kbd> | **Gamma Leap** | Leaps at whoever has the brackets, up to 30 blocks away, and slams them into the ground. Out of the sky as well, if they are flying. With nobody there he goes just as far, the way you look. 4 hearts. |
+| <kbd>Z</kbd> | **Puny God** | Takes somebody by the leg and beats the ground with them. 2 hearts. |
+| <kbd>B</kbd> | **Rip and Throw** | Tears a piece out of the ground and throws it. The world itself stays whole. 2 hearts. |
 | <kbd>Space</kbd> | **Massive Jump** | Every jump goes about ten blocks up. Jump while you run and it launches you forwards more than forty as well. Coming down hurts everybody around you. The farther you fall, the harder it hits. Sneak and jump for a small hop. |
 
 </details>
@@ -560,7 +560,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/captainamerica.png" alt="Captain America" width="100%">
 
-> Three rows of hearts, strength and speed. The fewer hearts he has left, the harder he hits and the faster he heals.
+> All-rounder, 30 hearts. Strength and speed. The fewer hearts he has left, the harder he hits and the faster he heals.
 
 **Where:** Find the Ridge Observatory in the mountains and use the storm chamber in the ball. His shield is somewhere else: frozen into a wall in the buried fort, in the snow.
 
@@ -571,12 +571,12 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | :---: | --- | --- |
 | <kbd>U</kbd> | **Suit** | Puts the suit on, or takes it off. |
 | <kbd>Left click</kbd> | **Fists and Shield** | Left click: a punch, a kick and a shield bash, one after another. |
-| <kbd>R</kbd> | **Ricochet** | The shield goes from one enemy to the next, up to five, and back to your arm. The numbers show the order. |
-| <kbd>Right click</kbd> | **Block and Throw** | Hold the shield up to stop whatever comes from in front, and send arrows back. Left click while you block to throw it. The meter under the crosshair shows how much more it can take: blows and holding it up wear it down, and when it is empty you cannot block for 6 seconds. |
-| <kbd>V</kbd> | **Shield Charge** | Runs behind the shield, and everybody in the way flies aside. |
-| <kbd>Z</kbd> | **Vault Kick** | Both feet into somebody, who flies into the next one. Works without the shield. |
-| <kbd>B</kbd> | **Ground Slam** | Comes down on the ground with the shield and throws back everybody around. |
-| <kbd>G</kbd> | **Shield Parry** | Block a hit from up to 8 blocks away, and the icon lights up for a second. Press it in that time and the shield knocks whoever hit you off balance: they stand still for 1 second and cannot move, hit or use abilities. That is your opening for Vault Kick or Shield Charge. Ready again after 3 seconds. |
+| <kbd>R</kbd> | **Ricochet** | The shield goes from one enemy to the next, up to five, and back to your arm. The numbers show the order. 3 hearts. |
+| <kbd>Right click</kbd> | **Block and Throw** | Hold the shield up to stop whatever comes from in front, and send arrows back. Left click while you block to throw it. The meter under the crosshair shows how much more it can take: 8 hearts, or 4 seconds. When it is empty you cannot block for 18 seconds. |
+| <kbd>V</kbd> | **Shield Charge** | Runs behind the shield, and everybody in the way flies aside. 2 hearts. |
+| <kbd>Z</kbd> | **Vault Kick** | Both feet into somebody, who flies into the next one. Works without the shield. 2 hearts. |
+| <kbd>B</kbd> | **Ground Slam** | Comes down on the ground with the shield and throws back everybody around. 3 hearts. |
+| <kbd>G</kbd> | **Shield Parry** | Block a hit from up to 8 blocks away, and the icon lights up for a second. Press it in that time and the shield knocks whoever hit you off balance: they stand still for 1 second and cannot move, hit or use abilities. That is your opening for Vault Kick or Shield Charge. Ready again after 18 seconds. |
 
 </details>
 
@@ -600,7 +600,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/strange.png" alt="Doctor Strange" width="100%">
 
-> Portals, whips of light and a cloak with a mind of its own. He is better at a distance than up close.
+> Controller, 30 hearts. Portals, whips of light and a cloak with a mind of its own. He is better at a distance than up close.
 
 **Where:** Find the Turned Library, hanging over a round court in dark, birch and flower forests, swamps or jungles. Climb the stair and use the case with the cloak.
 
@@ -612,10 +612,11 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | <kbd>U</kbd> | **Suit** | Weaves the suit on out of the amulet, and off again. |
 | <kbd>Left click</kbd> | **Whips** | Left click with an empty hand. They reach farther than an arm. |
 | <kbd>R</kbd> | **Portal** | Opens a portal where you look, or behind whoever you are locked on to. Anybody can go through, both ways. Press again to close it. |
-| <kbd>Right click</kbd> | **Shields of Light** | Hold it with empty hands. Nothing gets through from in front, but you walk slower. |
-| <kbd>V</kbd> | **Mirror Copies** | Four copies of you go for whoever you are locked on to. Press again to send them at somebody else. |
-| <kbd>Z</kbd> | **Turn Back Time** | Takes you back five seconds, to where you were and the health you had. |
-| <kbd>B</kbd> | **Whip Slam** | Both whips round somebody, up over your head and down on to the others. |
+| <kbd>Right click</kbd> | **Shields of Light** | Hold it with empty hands. They stop 8 hearts, or last 4 seconds, and then need 18 to come back. You walk slower meanwhile. |
+| <kbd>V</kbd> | **Mirror Copies** | Four copies of you go for whoever you are locked on to for 8 seconds. All four together do 4 hearts to a player. Press again to send them at somebody else. |
+| <kbd>Z</kbd> | **Turn Back Time** | Takes you back five seconds, to where you were. In a fight it gives back 4 hearts at most. |
+| <kbd>B</kbd> | **Whip Slam** | Both whips round somebody, up over your head and down on to the others: 2 hearts. Brings down flyers. |
+| <kbd>G</kbd> | **Crimson Bands** | Three red bands close round whoever has the brackets, up to 20 blocks away, and hold them for 2 seconds: they cannot move, hit or use abilities, and if they are flying they come down. Every 18 seconds. |
 | <kbd>Space in the air</kbd> | **Cloak** | Press jump in the air and the cloak carries you. Jump rises, sneak sinks, sprint is faster. It also catches you when you fall far. |
 
 </details>
@@ -639,7 +640,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/panther.png" alt="Black Panther" width="100%">
 
-> His suit takes in every blow and gives it all back at once. Without it he still wears the necklace that it comes from.
+> Bruiser, 34 hearts. His suit takes in every blow and gives it all back at once. Without it he still wears the necklace that it comes from.
 
 **Where:** Find the Panther Temple in savannas, jungles, badlands or plains, and walk in through the jaws. Eat the heart-shaped herb in the middle of the hall.
 
@@ -650,11 +651,11 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | :---: | --- | --- |
 | <kbd>U</kbd> | **Suit** | Runs out of the necklace over your body, and back into it. |
 | <kbd>Left click</kbd> | **Claws** | Left click with an empty hand: claws up, claws down, and a kick all the way round. |
-| <kbd>R</kbd> | **Kinetic Release** | Lets out everything the suit has taken in, all around you. The fuller it is, the farther and harder it hits. |
-| <kbd>Right click</kbd> | **Spear** | Throws the spear at whoever you are locked on to. Press again to call it back, and it hurts on its way out. |
-| <kbd>V</kbd> | **Pounce** | Pins somebody to the ground, rakes them, and springs off backwards. Anybody who is flying is held and raked up in the air. |
+| <kbd>R</kbd> | **Kinetic Release** | Lets out everything the suit has taken in, all around you. The fuller it is, the farther and harder it hits. Full, it does 4 hearts, every 30 seconds. |
+| <kbd>Right click</kbd> | **Spear** | Throws the spear at whoever you are locked on to. Press again to call it back, and it hurts on its way out. 2 hearts, there and back. |
+| <kbd>V</kbd> | **Pounce** | Pins somebody to the ground, rakes them, and springs off backwards. Anybody who is flying is held and raked up in the air. 2 hearts. |
 | <kbd>Z</kbd> | **Panther Senses** | Everybody near is outlined through walls, and you are faster. |
-| <kbd>B</kbd> | **Brace** | Hold it to cross your arms, for as long as you like. Nothing hurts you, and the suit takes it all in. You walk slowly meanwhile. Let go, and it is ready again after 1 second. |
+| <kbd>B</kbd> | **Brace** | Hold it to cross your arms. Nothing hurts you, and the suit takes it all in, for 8 hearts or 4 seconds. Then it needs 18 seconds; let go early, and only 1. You walk slowly meanwhile. |
 
 </details>
 
@@ -678,7 +679,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/antman.png" alt="Ant-Man" width="100%">
 
-> Tiny and hard to hit, or five times as tall as a player. The ants help out as well.
+> Agile, 24 hearts. Tiny and hard to hit, or five times as tall as a player. The ants help out as well.
 
 **Where:** Find the Pym Lab, a steel and glass ant as big as a house, in plains, forests, taiga, savannas or deserts. Go in under its head and take the tiny suit from the glass case.
 
@@ -689,11 +690,11 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | :---: | --- | --- |
 | <kbd>U</kbd> | **Suit** | Throws the tiny suit up, grows it and steps in. Press again and it shrinks back into your hand. |
 | <kbd>Left click</kbd> | **Fists** | Left click with an empty hand: a straight punch, a hook, and an uppercut that you shrink and grow behind. |
-| <kbd>R</kbd> | **Shrink** | Small, and back again. You are faster, you hit harder and most mobs miss you. |
-| <kbd>Right click</kbd> | **Pym Disc** | Makes a target a quarter of its size, slow and weak for 9 seconds. Not the Ender Dragon, the Wither or the Warden. |
-| <kbd>V</kbd> | **Giant** | A giant for up to 22 seconds. Long arms, blows that hit everybody around, and a stomp when you land from a jump. |
+| <kbd>R</kbd> | **Shrink** | Small, and back again. You are faster, you hit harder and most mobs miss you. Your first blow while you are small does 2 hearts more, every 6 seconds. |
+| <kbd>Right click</kbd> | **Pym Disc** | Makes a target a quarter of its size, slow and weak for 3 seconds. Not the Ender Dragon, the Wither or the Warden. 1 heart. Every 20 seconds. |
+| <kbd>V</kbd> | **Giant** | A giant for up to 22 seconds. Long arms, blows that hit everybody around, and a stomp when you land from a jump. The stomp does 3 hearts. |
 | <kbd>Z</kbd> | **Flying Ant** | Calls a flying ant and rides it wherever you look. Jump goes up, sneak goes down. Press again to get off. |
-| <kbd>B</kbd> | **Ant Swarm** | Your ants swarm over a target, bite it and slow it down. |
+| <kbd>B</kbd> | **Ant Swarm** | Your ants swarm over a target, bite it and slow it down. 2 hearts over 6 seconds. |
 
 </details>
 
@@ -717,7 +718,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/godemperordoom.png" alt="God Emperor Doom" width="100%">
 
-> The strongest there is, with seven rows of hearts. He brings everybody to their knees, tears the ground out of the earth and rules from a throne room in a world of its own.
+> Controller, 30 hearts. He brings everybody to their knees, tears the ground out of the earth and rules from a throne room in a world of its own.
 
 **Where:** Stop an incursion. One of the players who fought in it, chosen at random, is given his white mask. Put it on to become him.
 
@@ -726,14 +727,14 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 | Key | Ability | What it does |
 | :---: | --- | --- |
-| <kbd>R</kbd> | **Kneel** | Everyone within 64 blocks is forced to their knees. It stops whatever move they are in the middle of. They cannot move or attack for 4 seconds, and whoever flies is pulled down without being hurt by the fall. |
-| <kbd>Right click</kbd> | **Judgement** | A white beam from the sky, up to 60 blocks away. It follows them and keeps hitting until they have 4 hearts left. If they have 4 hearts or less when you use it, it kills them. |
-| <kbd>V</kbd> | **Doombots** | Touch the ground, and three huge Doombots climb out of white portals and fight for you for 20 seconds. Each has 150 hearts and hits hard enough to send people flying. Look at one and press again to swap places with it. |
-| <kbd>Z</kbd> | **Stolen Power** | Aim at another hero to take three of their five abilities, chosen at random, for 15 seconds. An evil hero loses the one attack it has. |
-| <kbd>B</kbd> | **Battleworld** | Tears the ground for 20 blocks around into the sky with everybody on it. Nobody can leave, and every evil hero and 6 Doombots come for the one you chose, while you float outside and watch. After 5 seconds everything that stands on it starts to fall apart and every cave in it fills up, and within a minute it is flat: nobody can hide. You cannot attack or be hurt until it ends. It lasts until that one is dead or only 2 of the evil heroes are left. Then it breaks, hurts everybody else on it, and the real ground with its buildings is just as it was. |
+| <kbd>R</kbd> | **Kneel** | Everyone within 30 blocks is forced to their knees. It stops whatever move they are in the middle of. They cannot move or attack for 2 seconds, and whoever flies is pulled down without being hurt by the fall. |
+| <kbd>Right click</kbd> | **Judgement** | A white beam from the sky, up to 30 blocks away. It follows them and keeps hitting: 4 hearts for a player. A creature it takes down to 4 hearts, and finishes one that has no more than that. |
+| <kbd>V</kbd> | **Doombots** | Touch the ground, and three huge Doombots climb out of white portals and fight for you for 20 seconds. Each has 150 hearts and hits hard enough to send people flying. Look at one and press again to swap places with it. All three together do 6 hearts to a player. |
+| <kbd>Z</kbd> | **Stolen Power** | Aim at another hero to take two of their five abilities, chosen at random, for 6 seconds. An evil hero loses the one attack it has. |
+| <kbd>B</kbd> | **Battleworld** | Tears the ground for 20 blocks around into the sky with everybody on it. Nobody can leave, and every evil hero and 6 Doombots come for the one you chose, while you float outside and watch. After 5 seconds everything that stands on it starts to fall apart and every cave in it fills up, and within a minute it is flat: nobody can hide. You cannot attack or be hurt until it ends. It lasts until that one is dead or only 2 of the evil heroes are left. Then it breaks, hurts everybody else on it, and the real ground with its buildings is just as it was. All of it together does 6 hearts to a player. |
 | <kbd>G</kbd> | **Throne Room** | Takes you to your throne room, where only you can attack, build or use anything. Visitors can only look, and go home when you leave. Press again to go back to where you were. You can leave for it once a minute, and come back any time. |
 | <kbd>Space ×2</kbd> | **Flight** | Jump twice to fly, and again to stop. Sprint to go faster. Standing still in the air, he crosses his arms. |
-| Always on | **Unbowed** | Always on. When a lot of damage hits him in a few seconds, he blasts everybody around him away and gets 6 hearts back, at most every 12 seconds. When something slows or holds him, such as Spider-Man's web, he has a 70% chance to break free. |
+| Always on | **Unbowed** | Always on. When a lot of damage hits him in a few seconds, he blasts everybody around him away and gets 1 heart back, at most every 12 seconds. When something slows or holds him, such as Spider-Man's web, he has a 70% chance to break free. |
 
 </details>
 
