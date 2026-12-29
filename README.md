@@ -157,7 +157,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/milesmorales.png" alt="Miles Morales" width="100%">
 
-> Quick, loose and hard to keep an eye on. Electricity runs through his hands, and when he does not want to be seen, he is not.
+> Quick, loose and hard to keep an eye on. Electricity runs through his hands, and when he does not want to be seen, he is not. His moves charge people up with venom marks, and the blast sets them all off.
 
 **Where:** Find a laboratory in forests, plains, savannas, taigas or deserts. Upstairs, behind the iron door with the warning stripes, right click the spider in its glass case. Its bite makes you one of the Spider-Men at random: you cannot choose which.
 
@@ -167,11 +167,13 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | Key | Ability | What it does |
 | :---: | --- | --- |
 | <kbd>U</kbd> | **Suit** | Puts the suit on, or takes it off. |
-| <kbd>R</kbd> | **Venom Punch** | Lunges at a target up to 24 blocks away and sends it flying with an electric punch. The venom jumps on to as many as 4 others close by. |
+| <kbd>R</kbd> | **Venom Punch** | Lunges at a target up to 24 blocks away and launches it straight up, ready for the Venom Dash. The venom jumps on to as many as 4 others close by. |
 | <kbd>Right click</kbd> | **Web Swing** | Hold it with an empty hand to swing, and let go to fly on, twisting as you go. Tap it for a web zip. Steer with the movement keys, and jump to reel yourself in. |
-| <kbd>V</kbd> | **Venom Dash** | Turns you into a streak of electricity that goes straight through a target up to 34 blocks away and anybody in between. They are left stunned. |
-| <kbd>Z</kbd> | **Camouflage** | Nobody sees you for 8 seconds, monsters lose you and nobody can lock on to you. Your first hit ends it, stuns, and is much stronger. |
-| <kbd>B</kbd> | **Mega Venom Blast** | Floats you up while you charge, then lets it all out at once: everybody within 9 blocks is hurt, thrown back and stunned. |
+| <kbd>V</kbd> | **Venom Dash** | Turns you into a streak of electricity that goes straight through a target up to 34 blocks away and anybody in between, also in the air. They are left stunned and with a venom mark, and you come out right behind them. |
+| <kbd>Z</kbd> | **Camouflage** | Nobody sees you for 8 seconds, monsters lose you and nobody can lock on to you. Your first hit ends it and is much stronger. Somebody with a venom mark is stunned by it for 2.5 seconds. |
+| <kbd>B</kbd> | **Mega Venom Blast** | Floats you up while you charge, then lets it all out at once: everybody within 9 blocks is hurt, thrown back and stunned. It sets off all venom marks, and each one adds up to 4 hearts of damage. |
+| Always on | **Venom Marks** | Your electricity stays on people you hit. Each mark is a ring of lightning around them, and a bolt next to your lock-on. The Venom Dash gives the first one. A Venom Punch adds one, just before or after the dash, and so does a hit from Camouflage: 3 at most. Marks do nothing until you use them: a hit from Camouflage stuns anybody marked, and the Mega Venom Blast sets off every mark, each for up to 4 extra hearts. They are gone 4 seconds after your last hit. |
+| Always on | **Full Combo** | Venom Punch launches them, Venom Dash goes through them in the air, Camouflage hides you, a punch from hiding stuns them, and the Mega Venom Blast finishes it with all 3 marks. Be quick: there are only 4 seconds between hits. |
 | Always on | **Wall Crawling** | Swing into a wall and you stick to it. Crawl with the movement keys, jump to leap off, sneak to let go. |
 
 </details>
