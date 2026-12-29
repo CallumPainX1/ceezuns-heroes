@@ -205,7 +205,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 | Key | Ability | What it does |
 | :---: | --- | --- |
-| <kbd>U</kbd> | **Suit** | Builds the suit around you, or takes it off. You need the Reactor on you. It gives you two rows of hearts, takes the edge off every hero's powers, and repairs you all the time: four times as fast once nothing has hurt you for 4 seconds. |
+| <kbd>U</kbd> | **Suit** | Builds the suit around you, or takes it off. You need the Reactor on you. It gives you three rows of hearts, takes the edge off every hero's powers, and repairs you all the time: four times as fast once nothing has hurt you for 4 seconds. |
 | <kbd>R</kbd> | **Wrist Rocket** | A rocket off the wrist that chases whoever is in the brackets. |
 | <kbd>Right click</kbd> | **Repulsor** | Blasts from the palms with an empty hand. There is no cooldown, so keep clicking, but aim well: they only bend a little towards whoever is close to your crosshair. A single blast is light and does not slow anybody down. Keep the button down for a second longer and let go to fire both at once. |
 | <kbd>V</kbd> | **Laser** | One press fires a huge red laser for a second. It stays on whoever is in the brackets, wherever they run, and burns through everybody else in the way. Aimed at nobody, it cuts plants, leaves, glass, ice and wood. |
@@ -244,7 +244,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 | Key | Ability | What it does |
 | :---: | --- | --- |
-| <kbd>U</kbd> | **Suit** | Builds the suit around you, or takes it off. You need the Reactor on you. It gives you two rows of hearts, takes the edge off every hero's powers, and repairs you all the time: four times as fast once nothing has hurt you for 4 seconds. |
+| <kbd>U</kbd> | **Suit** | Builds the suit around you, or takes it off. You need the Reactor on you. It gives you three rows of hearts, takes the edge off every hero's powers, and repairs you all the time: four times as fast once nothing has hurt you for 4 seconds. |
 | <kbd>R</kbd> | **Missile Barrage** | Pods rise behind your shoulders and mark up to six people near your crosshair. Twelve missiles pour out, shared between them, and chase them down. |
 | <kbd>Right click</kbd> | **Shoulder Minigun** | Hold right click with anything in your hand and the gun on your shoulder swings out and sprays whoever is in the brackets, following them on its own. You can run, fly and use every other weapon while it fires. Each hit is light and pushes nobody. After 6 seconds it is too hot and needs 4 to cool: the bar under your sight shows how hot it is. |
 | <kbd>V</kbd> | **Bunker Buster** | One huge rocket from the tube on your left shoulder. It drills into whatever it hits, or into whoever it hits and goes with them, and a second later it explodes. Blocks are not damaged. |
@@ -356,7 +356,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/thor.png" alt="Thor" width="100%">
 
-> Two rows of hearts, with the suit on or with Mjolnir in your hand, and only somebody worthy can lift that hammer. Lightning takes you wherever it lands, and the Bifrost takes everybody around you. With the Odin Force, every power does three times the damage and comes back twice as fast.
+> Three rows of hearts, with the suit on or with Mjolnir in your hand, and only somebody worthy can lift that hammer. Lightning takes you wherever it lands, and the Bifrost takes everybody around you. With the Odin Force, every power does three times the damage and comes back twice as fast.
 
 **Where:** First be worthy: craft a Rune of Worthiness and right click with it, or defeat 200 mobs with Stormbreaker. Then find the rune site, within about 4,500 blocks of where the world starts, and right click Mjolnir on its stone. Until you are worthy it does not move.
 
@@ -384,7 +384,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 2. Look for the rune site, within about 4,500 blocks of where the world starts. A thin column of light stands over it.
 3. Right click Mjolnir. The runes light up one after the other, and it comes with you.
 
-**Losing it:** Becoming another hero takes the suit off you and sends Mjolnir back to its stone. You stay worthy, so you can lift it again. If you die, it lies where you fell and waits for you.
+**Losing it:** Becoming another hero takes the suit off you and sends Mjolnir back to its stone. You stay worthy, so you can lift it again. Nobody can keep Mjolnir from you while you are Thor: if you die, it is in your hand again when you respawn, and left on the ground or in a chest it flies back to you after a few seconds. Any ability key pulls it out of your inventory.
 
 </details>
 
@@ -474,7 +474,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/hulk.png" alt="Hulk" width="100%">
 
-> One and a half times your size, and super fast when he sprints. Fighting and being hurt fill his rage. When it runs out he is Banner again, and worn out for a while.
+> Six rows of hearts. One and a half times your size, and super fast when he sprints. Fighting and being hurt fill his rage. When it runs out he is Banner again, and worn out for a while.
 
 **Where:** Find the Gamma Lab, half buried in plains, deserts, forests or snow. Go in at the front and pull the lever at the reactor.
 
@@ -513,7 +513,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/captainamerica.png" alt="Captain America" width="100%">
 
-> 40 health, strength and speed. The fewer hearts he has left, the harder he hits and the faster he heals.
+> Three rows of hearts, strength and speed. The fewer hearts he has left, the harder he hits and the faster he heals.
 
 **Where:** Find the Ridge Observatory in the mountains and use the storm chamber in the ball. His shield is somewhere else: frozen into a wall in the buried fort, in the snow.
 
@@ -669,7 +669,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/godemperordoom.png" alt="God Emperor Doom" width="100%">
 
-> The strongest there is. He brings everybody to their knees, tears the ground out of the earth and rules from a throne room in a world of its own.
+> The strongest there is, with seven rows of hearts. He brings everybody to their knees, tears the ground out of the earth and rules from a throne room in a world of its own.
 
 **Where:** Stop an incursion. One of the players who fought in it, chosen at random, is given his white mask. Put it on to become him.
 
