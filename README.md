@@ -157,7 +157,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 
 <img src="images/heroes/milesmorales.png" alt="Miles Morales" width="100%">
 
-> Quick, loose and hard to keep an eye on. Electricity runs through his hands, and when he does not want to be seen, he is not. His moves charge people up with venom marks, and the blast sets them all off.
+> A fast street fighter who stays right in your face. Red and pink electricity runs through his fists and his feet, and every blow leads into the next one.
 
 **Where:** Find a laboratory in forests, plains, savannas, taigas or deserts. Upstairs, behind the iron door with the warning stripes, right click the spider in its glass case. Its bite makes you one of the Spider-Men at random: you cannot choose which.
 
@@ -167,13 +167,14 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | Key | Ability | What it does |
 | :---: | --- | --- |
 | <kbd>U</kbd> | **Suit** | Puts the suit on, or takes it off. |
-| <kbd>R</kbd> | **Venom Punch** | Lunges at a target up to 24 blocks away and launches it straight up, ready for the Venom Dash. The venom jumps on to as many as 4 others close by. |
+| <kbd>Left click</kbd> | **Venom Fists** | With an empty hand, four clicks are four different blows: a jab and a cross for 2 hearts each, a spinning kick for 3, and an electric palm for 5 that knocks them back. You step in on your own from 5 blocks away. Wait more than a second and it starts over with the jab. |
 | <kbd>Right click</kbd> | **Web Swing** | Hold it with an empty hand to swing, and let go to fly on, twisting as you go. Tap it for a web zip. Steer with the movement keys, and jump to reel yourself in. |
-| <kbd>V</kbd> | **Venom Dash** | Turns you into a streak of electricity that goes straight through a target up to 34 blocks away and anybody in between, also in the air. They are left stunned and with a venom mark, and you come out right behind them. |
-| <kbd>Z</kbd> | **Camouflage** | Nobody sees you for 8 seconds, monsters lose you and nobody can lock on to you. Your first hit ends it and is much stronger. Somebody with a venom mark is stunned by it for 2.5 seconds. |
-| <kbd>B</kbd> | **Mega Venom Blast** | Floats you up while you charge, then lets it all out at once: everybody within 9 blocks is hurt, thrown back and stunned. It sets off all venom marks, and each one adds up to 4 hearts of damage. |
-| Always on | **Venom Marks** | Your electricity stays on people you hit. Each mark is a ring of lightning around them, and a bolt next to your lock-on. The Venom Dash gives the first one. A Venom Punch adds one, just before or after the dash, and so does a hit from Camouflage: 3 at most. Marks do nothing until you use them: a hit from Camouflage stuns anybody marked, and the Mega Venom Blast sets off every mark, each for up to 4 extra hearts. They are gone 4 seconds after your last hit. |
-| Always on | **Full Combo** | Venom Punch launches them, Venom Dash goes through them in the air, Camouflage hides you, a punch from hiding stuns them, and the Mega Venom Blast finishes it with all 3 marks. Be quick: there are only 4 seconds between hits. |
+| <kbd>R</kbd> | **Flurry** | Dashes to a target up to 16 blocks away and hits it six times, faster than anybody can block. It does 8 hearts, and the last one leaves them staggering for over a second. |
+| <kbd>V</kbd> | **Web Dropkick** | Webs the chest of a target up to 28 blocks away and pulls you in feet first for 8 hearts. If it sends them into a wall, they are stunned for 2 seconds. This is how you start a fight. |
+| <kbd>Z</kbd> | **Counter** | You raise your guard for a second. If somebody hits you in that time, it does nothing to you: you slip behind them and drive an elbow into them for 10 hearts, and they are stunned for 2 seconds. If nothing comes, you can try again after 4 seconds. Hitting somebody yourself lowers your guard. |
+| <kbd>G</kbd> | **Leg Sweep** | Spins low over the ground and takes the legs from everybody around you, for 5 hearts. They lie on the floor for 2.5 seconds, and the next blow that hits them there does 50% more. From up to 12 blocks away you slide in to your target first. |
+| <kbd>B</kbd> | **Venom Punch** | Teleports you right to a target up to 30 blocks away, so it cannot miss, and puts everything into one electric punch. It does 14 hearts, or 21 if they are on the floor, and sends them flying. |
+| Always on | **Full Combo** | Web Dropkick to get to them, then left clicks. Flurry while they are close, and as they stagger, Leg Sweep to put them on the floor. Finish with the Venom Punch, which hits half as hard again down there. Press the next key a moment early and it follows as soon as it can. If they hit back, Counter. |
 | Always on | **Wall Crawling** | Swing into a wall and you stick to it. Crawl with the movement keys, jump to leap off, sneak to let go. |
 
 </details>
