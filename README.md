@@ -214,8 +214,8 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | <kbd>R</kbd> | **Web Strike** | Zips to a target up to 28 blocks away, kicks it for 6 hearts and flips off again, leaving both of you in the air for the Air Combo. It is ready again at once for anybody you have not struck in the last 6 seconds, so you can bounce from one to the next. |
 | <kbd>V</kbd> | **Spider-Rush** | The metal arms carry you forward for up to 20 blocks, straight through everybody in the way, for 8 hearts each. Locked on to somebody, you follow them. Small walls do not stop you. |
 | <kbd>Z</kbd> | **Spider-Whiplash** | The arms grab as many as 6 people within 7 blocks, throw them up over your head and slam them into the ground, for 9 hearts each. It works in the air too, and is a good way to bring somebody down. |
-| <kbd>G</kbd> | **Spider-Shock** | The arms shoot out at your target and as many as 3 others in front of you, up to 16 blocks away, and electrocute them: 6 hearts each, and stunned for 2 seconds. Then they are pulled closer. |
-| <kbd>B</kbd> | **Spider-Barrage** | You slide in from up to 12 blocks away, and all four arms go wild on everybody in front of you: eight blows, together 16 hearts each, and the last one sends them flying. |
+| <kbd>G</kbd> | **Spider-Shock** | The arms shoot out at your target and as many as 3 others in front of you, up to 16 blocks away, and electrocute them: 6 hearts each, and stunned for 2 seconds (players for less than one). Then they are pulled closer. |
+| <kbd>B</kbd> | **Spider-Barrage** | You slide in from up to 12 blocks away, and all four arms go wild on everybody in front of you: eight blows, together 6 hearts each, and the last one sends them flying. |
 | Always on | **Full Combo** | Web Strike to get to them, then left clicks to beat them up in the air, and Spider-Whiplash to slam them down. Against many: Spider-Shock to stun them and pull them together, Spider-Rush through all of them, and Spider-Barrage to finish. Press the next key a moment early and it follows as soon as it can. |
 | Always on | **Wall Crawling** | Swing into a wall and you stick to it. Crawl with the movement keys, jump to leap off, sneak to let go. |
 
@@ -576,6 +576,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 | <kbd>V</kbd> | **Shield Charge** | Runs behind the shield, and everybody in the way flies aside. |
 | <kbd>Z</kbd> | **Vault Kick** | Both feet into somebody, who flies into the next one. Works without the shield. |
 | <kbd>B</kbd> | **Ground Slam** | Comes down on the ground with the shield and throws back everybody around. |
+| <kbd>G</kbd> | **Shield Parry** | Block a hit from up to 8 blocks away, and the icon lights up for a second. Press it in that time and the shield knocks whoever hit you off balance: they stand still for 1 second and cannot move, hit or use abilities. That is your opening for Vault Kick or Shield Charge. Ready again after 3 seconds. |
 
 </details>
 
