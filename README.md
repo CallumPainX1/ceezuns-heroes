@@ -5,7 +5,7 @@
 
 # Ceezun's Heroes
 
-**17 heroes, one mod, one jar.** Find their powers in your world, collect the Infinity Stones and stop another Earth from falling on yours.
+**18 heroes, one mod, one jar.** Find their powers in your world, collect the Infinity Stones and stop another Earth from falling on yours.
 
 [![Latest version](https://img.shields.io/github/v/release/CallumPainX1/ceezuns-heroes?style=for-the-badge&label=version&color=e62429)](https://github.com/CallumPainX1/ceezuns-heroes/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/CallumPainX1/ceezuns-heroes/total?style=for-the-badge&color=f0a030)](https://github.com/CallumPainX1/ceezuns-heroes/releases)
@@ -21,7 +21,7 @@
 <table>
 <tr><td width="50%"><img src="images/shots/incursion.jpg" alt="Another Earth over yours: an incursion"><br><sub>Another Earth over yours: an incursion</sub></td><td width="50%"><img src="images/shots/war-machine.jpg" alt="War Machine marks his targets"><br><sub>War Machine marks his targets</sub></td></tr>
 <tr><td width="50%"><img src="images/shots/panther-temple.jpg" alt="The Panther Temple"><br><sub>The Panther Temple</sub></td><td width="50%"><img src="images/shots/gamma-lab.jpg" alt="The Gamma Lab"><br><sub>The Gamma Lab</sub></td></tr>
-<tr><td width="50%"><img src="images/shots/turned-library.jpg" alt="The Turned Library"><br><sub>The Turned Library</sub></td><td width="50%"><img src="images/shots/menu.jpg" alt="Every hero is explained in the game"><br><sub>Every hero is explained in the game</sub></td></tr>
+<tr><td width="50%"><img src="images/shots/card-house.jpg" alt="Gambit's card house"><br><sub>Gambit's card house</sub></td><td width="50%"><img src="images/shots/menu.jpg" alt="Every hero is explained in the game"><br><sub>Every hero is explained in the game</sub></td></tr>
 </table>
 
 ## Install
@@ -71,7 +71,7 @@ Change them under Options → Controls. The ones on this page are the ones it co
 <tr><td width="33%" align="center"><a href="#dr-doom"><img src="images/heroes/drdoommod.png" alt="Dr Doom"></a><br><b>Dr Doom</b><br><sub>Sorcerer-king in an iron mask</sub></td><td width="33%" align="center"><a href="#stormbreaker"><img src="images/heroes/thors_weapons.png" alt="Stormbreaker"></a><br><b>Stormbreaker</b><br><sub>Forged in a dying star</sub></td><td width="33%" align="center"><a href="#thor"><img src="images/heroes/thor.png" alt="Thor"></a><br><b>Thor</b><br><sub>Whosoever holds this hammer</sub></td></tr>
 <tr><td width="33%" align="center"><a href="#wolverine"><img src="images/heroes/wolverine.png" alt="Wolverine"></a><br><b>Wolverine</b><br><sub>He always heals</sub></td><td width="33%" align="center"><a href="#deadpool"><img src="images/heroes/deadpool.png" alt="Deadpool"></a><br><b>Deadpool</b><br><sub>He knows he is in a game</sub></td><td width="33%" align="center"><a href="#hulk"><img src="images/heroes/hulk.png" alt="Hulk"></a><br><b>Hulk</b><br><sub>The angrier he gets, the harder he hits</sub></td></tr>
 <tr><td width="33%" align="center"><a href="#captain-america"><img src="images/heroes/captainamerica.png" alt="Captain America"></a><br><b>Captain America</b><br><sub>The shield always comes back</sub></td><td width="33%" align="center"><a href="#doctor-strange"><img src="images/heroes/strange.png" alt="Doctor Strange"></a><br><b>Doctor Strange</b><br><sub>Master of the mystic arts</sub></td><td width="33%" align="center"><a href="#black-panther"><img src="images/heroes/panther.png" alt="Black Panther"></a><br><b>Black Panther</b><br><sub>The suit remembers every hit</sub></td></tr>
-<tr><td width="33%" align="center"><a href="#ant-man"><img src="images/heroes/antman.png" alt="Ant-Man"></a><br><b>Ant-Man</b><br><sub>Any size he likes</sub></td><td width="33%" align="center"><a href="#god-emperor-doom"><img src="images/heroes/godemperordoom.png" alt="God Emperor Doom"></a><br><b>God Emperor Doom</b><br><sub>He sits above every world</sub></td></tr>
+<tr><td width="33%" align="center"><a href="#gambit"><img src="images/heroes/gambit.png" alt="Gambit"></a><br><b>Gambit</b><br><sub>Stick them with cards. Snap your fingers.</sub></td><td width="33%" align="center"><a href="#ant-man"><img src="images/heroes/antman.png" alt="Ant-Man"></a><br><b>Ant-Man</b><br><sub>Any size he likes</sub></td><td width="33%" align="center"><a href="#god-emperor-doom"><img src="images/heroes/godemperordoom.png" alt="God Emperor Doom"></a><br><b>God Emperor Doom</b><br><sub>He sits above every world</sub></td></tr>
 </table>
 
 ### Spider-Man
@@ -670,6 +670,37 @@ Change them under Options → Controls. The ones on this page are the ones it co
 **Losing it:** Becoming another hero takes the powers away, and the herb grows again.
 
 </details>
+
+<p align="right"><a href="#ceezuns-heroes">⬆ back to the top</a></p>
+
+---
+
+### Gambit
+
+<img src="images/heroes/gambit.png" alt="Gambit" width="100%">
+
+> All-rounder, 30 hearts. He charges playing cards with energy until they glow, sticks them to people, and sets them all off at once. He has no shield, no healing and no flight, and without cards on somebody his Snap does nothing.
+
+**Where:** Find the card house, a rose-coloured New Orleans townhouse with black iron balconies, in swamps, forests, meadows or plains. Take the glowing deck from the round table inside.
+
+<details>
+<summary><b>🃏 Abilities</b></summary>
+
+| Key | Ability | What it does |
+| :---: | --- | --- |
+| <kbd>U</kbd> | **Suit** | Cards run up your body and leave the coat behind. |
+| <kbd>Left click</kbd> | **Bo Staff** | Left click with an empty hand or the Bo Staff item: a jab, a sweep, and a spin over your head. |
+| <kbd>Right click</kbd> | **Charged Card** | Flicks a glowing card at whoever you are locked on to, up to 30 blocks. It sticks to them. 1 heart, every 4 seconds. |
+| <kbd>R</kbd> | **Sleight of Hand** | Spins round somebody close and slips a card onto their back. 1 heart, every 6 seconds. |
+| <kbd>V</kbd> | **Staff Vault** | Plants the staff, flies over to them and kicks them with both feet. 1 heart, every 9 seconds. |
+| <kbd>Z</kbd> | **Charged Slam** | Drives the staff into the ground, and the blast throws everybody near you up. 2 hearts, every 15 seconds. |
+| <kbd>B</kbd> | **Snap** | Click your fingers, and every card you have on anybody explodes: 1 heart for each, up to 3. It knocks flyers out of the air. Every 12 seconds. |
+| <kbd>G</kbd> | **Royal Flush** | Throws the whole deck. It whirls round them for 2 seconds and follows them wherever they go. 4 hearts, every 60 seconds. |
+| Always on | **How it fits together** | Stick a card on from far away, vault in, slip a second one on, slam them up, throw the third, and Snap. Cards stay on for 6 seconds after the last one landed, everybody can see them glow, and none stick to somebody who is blocking. |
+
+</details>
+
+**Losing it:** Becoming another hero takes the powers away, and the deck goes back on its table.
 
 <p align="right"><a href="#ceezuns-heroes">⬆ back to the top</a></p>
 
